@@ -1,0 +1,13 @@
+/* Shared startup mobile overrides */
+@media (max-width: 900px) {
+  .container { width: min(1120px, calc(100vw - 24px)); }
+  .header-row, .main-nav, .header-actions { flex-wrap: wrap; }
+}
+
+@media (max-width: 640px) {
+  html, body { overflow-x: hidden; }
+  img, video, iframe { max-width: 100%; height: auto; }
+  .btn, button, input, select, textarea { width: 100%; }
+  [class*="grid"], [class*="layout"], [class*="columns"] { grid-template-columns: 1fr !important; }
+  [class*="table"] { overflow-x: auto; display: block; }
+}

@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container" style="padding-top: 40px; padding-bottom: 40px;">
+    <section style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+      <h1 style="margin: 0;">Admin Dashboard</h1>
+      <div style="display: flex; gap: 10px;">
+        <button id="add-employee-btn" class="btn">+ Add Employee</button>
+        <button id="logout-btn" class="btn ghost">Logout</button>
+      </div>
+    </section>
+
+    <p id="admin-status" aria-live="polite"></p>
+
+    <section id="employee-form-section" class="card" style="padding: 16px; margin-top: 16px; display: none;">
+      <h2 id="form-title" style="margin-top: 0;">Add Employee</h2>
+      <form id="employee-form">
+        <input type="hidden" id="employee-id" />
+
+        <label for="employee-name">Name</label>
+        <input id="employee-name" type="text" required style="width: 100%; margin-bottom: 10px;" />
+
+        <label for="employee-role">Role</label>
+        <input id="employee-role" type="text" required style="width: 100%; margin-bottom: 10px;" />
+
+        <label for="employee-description">Description</label>
+        <textarea id="employee-description" rows="4" style="width: 100%; margin-bottom: 10px;"></textarea>
+
+        <label for="employee-image-file">Image Upload</label>
+        <input id="employee-image-file" type="file" accept="image/*" style="display: block; margin-bottom: 10px;" />
+
+        <label for="employee-image-url">Or Image URL</label>
+        <input id="employee-image-url" type="text" placeholder="https://example.com/photo.jpg" style="width: 100%; margin-bottom: 14px;" />
+
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="submit" class="btn" id="save-employee-btn">Save Employee</button>
+          <button type="button" class="btn ghost" id="cancel-form-btn">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section style="margin-top: 20px;">
+      <div id="employees-container" style="display: grid; gap: 16px;"></div>
+    </section>
+
+    <section style="margin-top: 32px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+        <h2 style="margin: 0;">Plans & Pricing</h2>
+        <button id="add-plan-btn" class="btn" type="button">+ Add Plan</button>
+      </div>
+
+      <section id="plan-form-section" class="card" style="padding: 16px; margin-top: 16px; display: none;">
+        <h3 id="plan-form-title" style="margin-top: 0;">Add Plan</h3>
+        <form id="plan-form">
+          <input type="hidden" id="plan-id" />
+
+          <label for="plan-title">Title</label>
+          <input id="plan-title" type="text" required style="width: 100%; margin-bottom: 10px;" />
+
+          <label for="plan-price">Price Text</label>
+          <input id="plan-price" type="text" required style="width: 100%; margin-bottom: 10px;" />
+
+          <label for="plan-variant">Variant</label>
+          <select id="plan-variant" style="width: 100%; margin-bottom: 10px;">
+            <option value="basic">basic</option>
+            <option value="standard">standard</option>
+            <option value="advanced">advanced</option>
+          </select>
+
+          <label for="plan-features">Features (one per line)</label>
+          <textarea id="plan-features" rows="4" style="width: 100%; margin-bottom: 10px;"></textarea>
+
+          <label style="display: inline-flex; align-items: center; gap: 8px; margin-bottom: 12px;">
+            <input id="plan-popular" type="checkbox" />
+            Mark as Most Popular
+          </label>
+
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <button type="submit" class="btn">Save Plan</button>
+            <button type="button" id="cancel-plan-form-btn" class="btn ghost">Cancel</button>
+          </div>
+        </form>
+      </section>
+
+      <div id="plans-container" style="display: grid; gap: 16px; margin-top: 16px;"></div>
+    </section>
+  </main>
+
+  <script>
+    const API_BASE = 'https://webcore-backend-lrgu.onrender.com';
+    const employeesContainer = document.getElementById('employees-container');
+    const adminStatus = document.getElementById('admin-status');
+    const addEmployeeBtn = document.getElementById('add-employee-btn');
+    const logoutBtn = document.getElementById('logout-btn');
+
+    const formSection = document.getElementById('employee-form-section');
+    const formTitle = document.getElementById('form-title');
+    const employeeForm = document.getElementById('employee-form');
+    const employeeIdInput = document.getElementById('employee-id');
+    const employeeNameInput = document.getElementById('employee-name');
+    const employeeRoleInput = document.getElementById('employee-role');
+    const employeeDescriptionInput = document.getElementById('employee-description');
+    const employeeImageFileInput = document.getElementById('employee-image-file');
+    const employeeImageUrlInput = document.getElementById('employee-image-url');
+    const cancelFormBtn = document.getElementById('cancel-form-btn');
+    const addPlanBtn = document.getElementById('add-plan-btn');
+    const planFormSection = document.getElementById('plan-form-section');
+    const planFormTitle = document.getElementById('plan-form-title');
+    const planForm = document.getElementById('plan-form');
+    const planIdInput = document.getElementById('plan-id');
+    const planTitleInput = document.getElementById('plan-title');
+    const planPriceInput = document.getElementById('plan-price');
+    const planVariantInput = document.getElementById('plan-variant');
+    const planFeaturesInput = document.getElementById('plan-features');
+    const planPopularInput = document.getElementById('plan-popular');
+    const cancelPlanFormBtn = document.getElementById('cancel-plan-form-btn');
+    const plansContainer = document.getElementById('plans-container');
+
+    let employees = [];
+    let plans = [];
+
+    const adminToken = localStorage.getItem('adminToken');
+    const isLoggedIn = localStorage.getItem('isAdminLoggedIn') === 'true';
+    if (!isLoggedIn || !adminToken) {
+      window.location.href = 'dashboard.html';
+    }
+
+    const getAuthHeaders = (extraHeaders = {}) => ({
+      'x-admin-token': localStorage.getItem('adminToken') || '',
+      ...extraHeaders,
+    });
+
+    const showStatus = (message, isError = false) => {
+      adminStatus.textContent = message;
+      adminStatus.style.color = isError ? '#b42349' : '#0f766e';
+    };
+
+    const openFormForAdd = () => {
+      formTitle.textContent = 'Add Employee';
+      employeeIdInput.value = '';
+      employeeForm.reset();
+      formSection.style.display = 'block';
+    };
+
+    const openFormForEdit = (employee) => {
+      formTitle.textContent = 'Edit Employee';
+      employeeIdInput.value = employee.id;
+      employeeNameInput.value = employee.name || '';
+      employeeRoleInput.value = employee.role || '';
+      employeeDescriptionInput.value = employee.description || '';
+      employeeImageUrlInput.value = employee.image || '';
+      employeeImageFileInput.value = '';
+      formSection.style.display = 'block';
+    };
+
+    const closeForm = () => {
+      formSection.style.display = 'none';
+      employeeForm.reset();
+      employeeIdInput.value = '';
+    };
+
+    const createEmployeeCard = (employee) => {
+      const card = document.createElement('article');
+      card.className = 'card about-profile-card';
+
+      const photo = document.createElement('img');
+      photo.className = 'about-profile-photo';
+      photo.src = employee.image || 'images/ded.jpg';
+      photo.alt = `${employee.name || 'Employee'} portrait`;
+      photo.loading = 'lazy';
+
+      const name = document.createElement('h3');
+      name.className = 'about-profile-name';
+      name.textContent = employee.name || 'Unnamed';
+
+      const role = document.createElement('p');
+      role.className = 'about-profile-role';
+      role.textContent = employee.role || '';
+
+      const desc = document.createElement('p');
+      desc.className = 'about-profile-desc';
+      desc.textContent = employee.description || '';
+
+      const actions = document.createElement('div');
+      actions.style.display = 'flex';
+      actions.style.gap = '10px';
+      actions.style.marginTop = '10px';
+
+      const editBtn = document.createElement('button');
+      editBtn.type = 'button';
+      editBtn.className = 'btn';
+      editBtn.textContent = 'Edit';
+      editBtn.addEventListener('click', () => openFormForEdit(employee));
+
+      const deleteBtn = document.createElement('button');
+      deleteBtn.type = 'button';
+      deleteBtn.className = 'btn ghost';
+      deleteBtn.textContent = 'Delete';
+      deleteBtn.addEventListener('click', () => deleteEmployee(employee.id));
+
+      actions.append(editBtn, deleteBtn);
+      card.append(photo, name, role, desc, actions);
+      return card;
+    };
+
+    const renderEmployees = () => {
+      employeesContainer.innerHTML = '';
+      employees.forEach((employee) => {
+        employeesContainer.appendChild(createEmployeeCard(employee));
+      });
+    };
+
+    const fetchEmployees = async () => {
+      try {
+        const response = await fetch(`${API_BASE}/employees`);
+        if (!response.ok) throw new Error('Failed to fetch employees');
+        const data = await response.json();
+        employees = Array.isArray(data) ? data : [];
+        renderEmployees();
+      } catch (error) {
+        console.error(error);
+        showStatus('Failed to load employees', true);
+      }
+    };
+
+    const uploadImageIfNeeded = async () => {
+      const file = employeeImageFileInput.files[0];
+      if (!file) return employeeImageUrlInput.value.trim();
+
+      const formData = new FormData();
+      formData.append('image', file);
+
+      const response = await fetch(`${API_BASE}/upload`, {
+        method: 'POST',
+        headers: getAuthHeaders(),
+        body: formData,
+      });
+
+      if (response.status === 401) throw new Error('Unauthorized');
+      if (!response.ok) throw new Error('Image upload failed');
+      const result = await response.json();
+      return result.imageUrl;
+    };
+
+    const saveEmployee = async (event) => {
+      event.preventDefault();
+      const isEditMode = Boolean(employeeIdInput.value);
+
+      try {
+        const imageUrl = await uploadImageIfNeeded();
+
+        const payload = {
+          name: employeeNameInput.value.trim(),
+          role: employeeRoleInput.value.trim(),
+          description: employeeDescriptionInput.value.trim(),
+          image: imageUrl,
+        };
+
+        const endpoint = isEditMode
+          ? `${API_BASE}/employees/${employeeIdInput.value}`
+          : `${API_BASE}/employees`;
+
+        const method = isEditMode ? 'PUT' : 'POST';
+
+        const response = await fetch(endpoint, {
+          method,
+          headers: getAuthHeaders({ 'Content-Type': 'application/json' }),
+          body: JSON.stringify(payload),
+        });
+
+        if (response.status === 401) throw new Error('Unauthorized');
+        if (!response.ok) throw new Error('Failed to save employee');
+
+        showStatus(isEditMode ? 'Employee updated' : 'Employee added');
+        closeForm();
+        await fetchEmployees();
+      } catch (error) {
+        console.error(error);
+        if (error.message === 'Unauthorized') {
+          showStatus('Session expired. Please login again.', true);
+          localStorage.removeItem('adminToken');
+          localStorage.removeItem('isAdminLoggedIn');
+          window.location.href = 'dashboard.html';
+          return;
+        }
+        showStatus('Could not save employee', true);
+      }
+    };
+
+    const deleteEmployee = async (id) => {
+      if (!window.confirm('Delete this employee?')) return;
+
+      try {
+        const response = await fetch(`${API_BASE}/employees/${id}`, {
+          method: 'DELETE',
+          headers: getAuthHeaders(),
+        });
+        if (response.status === 401) throw new Error('Unauthorized');
+        if (!response.ok) throw new Error('Failed to delete employee');
+
+        showStatus('Employee deleted');
+        await fetchEmployees();
+      } catch (error) {
+        console.error(error);
+        if (error.message === 'Unauthorized') {
+          showStatus('Session expired. Please login again.', true);
+          localStorage.removeItem('adminToken');
+          localStorage.removeItem('isAdminLoggedIn');
+          window.location.href = 'dashboard.html';
+          return;
+        }
+        showStatus('Could not delete employee', true);
+      }
+    };
+
+    const openPlanFormForAdd = () => {
+      planFormTitle.textContent = 'Add Plan';
+      planForm.reset();
+      planIdInput.value = '';
+      planFormSection.style.display = 'block';
+    };
+
+    const openPlanFormForEdit = (plan) => {
+      planFormTitle.textContent = 'Edit Plan';
+      planIdInput.value = plan.id;
+      planTitleInput.value = plan.title || '';
+      planPriceInput.value = plan.priceText || '';
+      planVariantInput.value = plan.variant || 'basic';
+      planFeaturesInput.value = Array.isArray(plan.features) ? plan.features.join('\n') : '';
+      planPopularInput.checked = Boolean(plan.popular);
+      planFormSection.style.display = 'block';
+    };
+
+    const closePlanForm = () => {
+      planFormSection.style.display = 'none';
+      planForm.reset();
+      planIdInput.value = '';
+    };
+
+    const createPlanCard = (plan) => {
+      const card = document.createElement('article');
+      card.className = `pricing-card pricing-card-${plan.variant || 'basic'}`;
+
+      const title = document.createElement('h3');
+      title.textContent = plan.title || 'Plan';
+
+      const badge = document.createElement('span');
+      badge.className = 'pricing-negotiable-badge';
+      badge.textContent = 'Negotiable';
+
+      const points = document.createElement('ul');
+      points.className = 'pricing-points';
+      (Array.isArray(plan.features) ? plan.features : []).forEach((feature) => {
+        const li = document.createElement('li');
+        li.textContent = feature;
+        points.appendChild(li);
+      });
+
+      const range = document.createElement('p');
+      range.className = 'pricing-range';
+      range.textContent = plan.priceText || '';
+
+      const actions = document.createElement('div');
+      actions.style.display = 'flex';
+      actions.style.gap = '10px';
+      actions.style.marginTop = '12px';
+
+      const editBtn = document.createElement('button');
+      editBtn.className = 'btn';
+      editBtn.type = 'button';
+      editBtn.textContent = 'Edit';
+      editBtn.addEventListener('click', () => openPlanFormForEdit(plan));
+
+      const deleteBtn = document.createElement('button');
+      deleteBtn.className = 'btn ghost';
+      deleteBtn.type = 'button';
+      deleteBtn.textContent = 'Delete';
+      deleteBtn.addEventListener('click', () => deletePlan(plan.id));
+
+      actions.append(editBtn, deleteBtn);
+      card.append(title, badge, points, range, actions);
+
+      if (plan.popular) {
+        const wrap = document.createElement('div');
+        wrap.className = 'pricing-card-wrap';
+        const popular = document.createElement('span');
+        popular.className = 'pricing-popular-badge';
+        popular.textContent = 'Most Popular';
+        wrap.append(popular, card);
+        return wrap;
+      }
+
+      return card;
+    };
+
+    const renderPlans = () => {
+      plansContainer.innerHTML = '';
+      plans.forEach((plan) => plansContainer.appendChild(createPlanCard(plan)));
+    };
+
+    const fetchPlans = async () => {
+      try {
+        const response = await fetch(`${API_BASE}/plans`);
+        if (!response.ok) throw new Error('Failed to fetch plans');
+        const data = await response.json();
+        plans = Array.isArray(data) ? data : [];
+        renderPlans();
+      } catch (error) {
+        console.error(error);
+        showStatus('Failed to load plans', true);
+      }
+    };
+
+    const savePlan = async (event) => {
+      event.preventDefault();
+      const isEdit = Boolean(planIdInput.value);
+
+      const payload = {
+        title: planTitleInput.value.trim(),
+        priceText: planPriceInput.value.trim(),
+        variant: planVariantInput.value,
+        popular: planPopularInput.checked,
+        features: planFeaturesInput.value
+          .split('\n')
+          .map((item) => item.trim())
+          .filter(Boolean),
+      };
+
+      try {
+        const endpoint = isEdit ? `${API_BASE}/plans/${planIdInput.value}` : `${API_BASE}/plans`;
+        const method = isEdit ? 'PUT' : 'POST';
+        const response = await fetch(endpoint, {
+          method,
+          headers: getAuthHeaders({ 'Content-Type': 'application/json' }),
+          body: JSON.stringify(payload),
+        });
+
+        if (response.status === 401) throw new Error('Unauthorized');
+        if (!response.ok) throw new Error('Failed to save plan');
+
+        closePlanForm();
+        showStatus(isEdit ? 'Plan updated' : 'Plan added');
+        await fetchPlans();
+      } catch (error) {
+        console.error(error);
+        if (error.message === 'Unauthorized') {
+          localStorage.removeItem('adminToken');
+          localStorage.removeItem('isAdminLoggedIn');
+          window.location.href = 'dashboard.html';
+          return;
+        }
+        showStatus('Could not save plan', true);
+      }
+    };
+
+    const deletePlan = async (id) => {
+      if (!window.confirm('Delete this plan?')) return;
+      try {
+        const response = await fetch(`${API_BASE}/plans/${id}`, {
+          method: 'DELETE',
+          headers: getAuthHeaders(),
+        });
+        if (response.status === 401) throw new Error('Unauthorized');
+        if (!response.ok) throw new Error('Failed to delete plan');
+        showStatus('Plan deleted');
+        await fetchPlans();
+      } catch (error) {
+        console.error(error);
+        if (error.message === 'Unauthorized') {
+          localStorage.removeItem('adminToken');
+          localStorage.removeItem('isAdminLoggedIn');
+          window.location.href = 'dashboard.html';
+          return;
+        }
+        showStatus('Could not delete plan', true);
+      }
+    };
+
+    addEmployeeBtn.addEventListener('click', openFormForAdd);
+    cancelFormBtn.addEventListener('click', closeForm);
+    employeeForm.addEventListener('submit', saveEmployee);
+    addPlanBtn.addEventListener('click', openPlanFormForAdd);
+    cancelPlanFormBtn.addEventListener('click', closePlanForm);
+    planForm.addEventListener('submit', savePlan);
+    logoutBtn.addEventListener('click', () => {
+      localStorage.removeItem('isAdminLoggedIn');
+      localStorage.removeItem('adminToken');
+      window.location.href = 'dashboard.html';
+    });
+
+    fetchEmployees();
+    fetchPlans();
+  </script>
+</body>
+</html>

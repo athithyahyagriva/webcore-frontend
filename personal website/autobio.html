@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Athithya Hyagriva</title>
+
+<!-- Fonts for the hero + brand typography -->
+<link href="https://fonts.googleapis.com/css2?family=Geo&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Main stylesheet -->
+<link rel="stylesheet" href="abstyle.css">
+<style id=""codex-back-home-style"">
+  .codex-back-home {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 9999;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: rgba(255,255,255,0.92);
+    color: #111;
+    font: 600 14px/1.1 ""Space Grotesk"", ""Segoe UI"", sans-serif;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    backdrop-filter: blur(3px);
+  }
+  .codex-back-home:hover {
+    transform: translateY(-1px);
+    background: #fff;
+  }
+</style>
+</head>
+
+<body>
+  <a class="codex-back-home" href="../index.html" aria-label="Back to main website">Back</a>
+
+
+<!-- Fullscreen gate that waits for user interaction -->
+<div id="gate">
+  <div class="click"> CLICK ANYWHERE TO CONTINUE</div>
+</div>
+
+
+
+
+
+<!-- Intro/loader layer (canvas + signature animation) -->
+<div id="loader">
+  <video id="loader-video" autoplay muted loop playsinline preload="metadata">
+    <source src="abimages/loadvid.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Animated canvas background -->
+  <canvas id="code-bg"></canvas>
+
+
+  <!-- Intro text that fades in/out -->
+<div id="intro-text">
+  IN THE WORLD OF INFINITE POSSIBILITIES
+</div>
+
+
+<!-- SVG signature used for the animated draw effect -->
+<svg id="signature"  xmlns="http://www.w3.org/2000/svg" width="4320" height="5416" viewBox="0 0 4320 5416" fill="none">
+<rect width="4320" height="5416" fill="transparent"/>
+<path d="M4298.01 1551.69C1648.81 4187.29 942.178 4901.85 920.011 4929.69" stroke="black" stroke-width="60"/>
+<path d="M618.011 2761.69L3901.01 19.1863" stroke="white" stroke-width="50"/>
+<path d="M3636.01 1003.69C3737.51 2060.69 4077.18 987.686 4082.51 987.686" stroke="white" stroke-width="60"/>
+<path d="M3393.51 1174.19L3410.1 1028.08L3457.92 985.134L3511.6 964.186H3558.45L3590.16 970.471L3617 985.134L3635.55 1001.37L3656.53 1033.31L3671.66 1082.02M3671.66 1174.19V1082.02M3671.66 1082.02C3665.64 1060.2 3658.38 1048.08 3677.51 1174.19" stroke="white" stroke-width="50"/>
+<path d="M3669.51 1158.69C3728.51 1158.69 3504.51 2022.69 3393.01 1158.69" stroke="white" stroke-width="50"/>
+<path d="M3135.01 1731.69C3246.01 1767.69 3408.51 1757.69 3196.51 1211.69M3227.01 1345.19C3279.51 1342.19 3802.51 2195.19 3478.51 2767.19M3487.05 2751.69C3405.55 2911.69 3081.51 3061.69 3109.01 2451.69" stroke="white" stroke-width="50"/>
+<path d="M2988.51 1989.69L2998.01 2044.19H3029.51L3043.01 1978.19" stroke="white" stroke-width="50"/>
+<path d="M2651.01 1845.19L2726.51 1283.19L3002.01 2023.19M3023.51 2023.19C3131.51 1818.19 3167.01 1604.69 2975.01 1267.19" stroke="white" stroke-width="50"/>
+<path d="M2343.01 789.186C1868.01 621.686 2656.51 1672.19 2783.51 2233.69" stroke="white" stroke-width="50"/>
+<path d="M2337.3 784.686C2337.3 784.686 2362.98 804.186 2323.51 898.686" stroke="white" stroke-width="50"/>
+<path d="M2571.62 2714.07C2109.3 2346.28 2097.88 1625.25 2346.95 818.377" stroke="white" stroke-width="50"/>
+<path d="M1983.51 1273.69C2409.51 1839.69 2542.51 2204.19 2569.51 2719.19" stroke="white" stroke-width="50"/>
+<path d="M1897.01 2232.19C1898.21 2219.39 1905.18 2210.19 1908.51 2207.19L1922.51 2201.19L1927.01 2202.93M1927.01 2202.93L1938.01 2207.19L1942.01 2223.19V2232.19L1938.01 2243.19H1922.51H1908.51L1897.01 2236.69L1890.51 2223.19V2218.69L1908.51 2213.19L1927.01 2202.93Z" stroke="white" stroke-width="50"/>
+<path d="M2016.01 2433.69C2157.51 2837.69 2291.34 2950.19 2302.51 2967.69" stroke="white" stroke-width="50"/>
+<path d="M1465.51 2400.11L1520.81 2361.19H1561.68L1965.09 3203.93L2015.1 3273.19L2067.51 3137.7V3057.32" stroke="white" stroke-width="50"/>
+<path d="M1561.51 3878.69C1432.01 3321.19 1240.01 3032.69 1495.01 2360.69" stroke="white" stroke-width="50"/>
+<path d="M1145.51 1191.19C1507.51 2604.19 1674.51 2938.69 1563.01 3878.69" stroke="white" stroke-width="50"/>
+<path d="M1090.01 4003.69C665.011 2924.69 1119.57 2268.2 1138.51 1156.19" stroke="white" stroke-width="50"/>
+<path d="M194.511 334.186C796.011 2280.69 297.511 3562.19 194.511 5413.69M776.511 1573.69C1152.51 2576.69 1298.51 4087.69 1298.51 4150.19C1298.51 4212.69 1131.51 4247.69 1090.01 3989.69" stroke="white" stroke-width="50"/>
+<g filter="url(#filter0_d_0_1)">
+<path d="M962.011 4598.69C344.751 3664.2 -256.799 2070.16 175.993 334.686" stroke="white" stroke-width="50"/>
+</g>
+<path class="parallel-line" d="M618.011 5081.69L4501.01 1372.0863" stroke="white" stroke-width="50"/>
+<path class="curved-line" d="M962.011 4590.05C344.751 3655.56 -256.799 2061.53 175.993 326.04932" stroke="white" stroke-width="50"/>
+<defs>
+<filter id="filter0_d_0_1" x="0" y="328.637" width="986.872" height="4291.83" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+</filter>
+</defs>
+</svg>
+
+
+
+<!-- Credit line under the signature -->
+<div id="name">DEVELOPED BY ATHITHYA&nbsp;HYAGRIVA</div>
+
+</div>
+
+<!-- Button to jump past loader into main content -->
+<button id="skip-main" type="button">SKIP TO MAIN PAGE</button>
+
+
+<!-- Main site content (hidden until loader finishes) -->
+<div id="main">
+  <!-- Sticky top navigation -->
+  <header class="site-nav">
+    <div class="brand">
+      <span class="brand-mark">AH</span>
+      <span class="brand-text">Athithya Hyagriva</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#vision">Vision</a>
+      <a href="#features">Features</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="mute-btn" id="mute-toggle" type="button" aria-pressed="false">Mute</button>
+    <button class="nav-cta" type="button">Enter Studio</button>
+  </header>
+
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+  <div class="fx-vignette" aria-hidden="true"></div>
+  <div class="fx-noise" aria-hidden="true"></div>
+  <div class="fx-radials" aria-hidden="true"></div>
+
+  <!-- Hero section -->
+  <section class="hero" id="vision">
+    <div class="hero-inner hero-hud">
+      <p class="hero-tag">FREELANCE DESIGNER / DEVELOPER</p>
+      <h1 class="hero-name">ATHITHYA HYAGRIVA</h1>
+      <div class="hero-portrait-removed">
+        <img src="abimages/portrait.jpg" alt="Athithya Hyagriva portrait">
+      </div>
+      
+      <div class="hero-symbols" aria-hidden="true">
+        <span>✦</span>
+        <span>✺</span>
+        <span>✧</span>
+        <span>✶</span>
+        <span>⟡</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-content">
+
+  <!-- Feature grid -->
+  <section class="features" id="features">
+    <div class="section-head">
+      <h2>Cool Features</h2>
+      <p>Designed to feel bold, fast, and alive.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <h3>Signature Sync</h3>
+        <p>Audio, motion, and SVG strokes timed to a single cinematic beat.</p>
+        <span class="chip">Timecode Engine</span>
+      </article>
+      <article class="feature-card">
+        <h3>Reality Layers</h3>
+        <p>Depth from gradients, glow, and subtle parallax without heavy scripts.</p>
+        <span class="chip">Atmospheric UI</span>
+      </article>
+      <article class="feature-card">
+        <h3>Hype Meter</h3>
+        <p>Reactive UI elements that pulse with user intent and sound.</p>
+        <span class="chip">Motion System</span>
+      </article>
+      <article class="feature-card">
+        <h3>Infinity Grid</h3>
+        <p>A soft grid backdrop that holds the composition together.</p>
+        <span class="chip">Spatial Rhythm</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- Showcase cards -->
+  <section class="showcase" id="work">
+    <div class="section-head">
+      <h2>Signature Work</h2>
+      <p>Selective experiments and launch‑ready systems.</p>
+    </div>
+    <div class="showcase-row">
+      <div class="showcase-card">
+        <div class="metric">
+          <span class="metric-label">Flow</span>
+          <span class="metric-value">98%</span>
+        </div>
+        <h3>Velocity UI</h3>
+        <p>High‑contrast layouts that keep focus and eliminate noise.</p>
+      </div>
+      <div class="showcase-card">
+        <div class="metric">
+          <span class="metric-label">Tempo</span>
+          <span class="metric-value">120 BPM</span>
+        </div>
+        <h3>Pulse Engine</h3>
+        <p>Motion tuned for cinematic pacing and clarity.</p>
+      </div>
+      <div class="showcase-card">
+        <div class="metric">
+          <span class="metric-label">Signal</span>
+          <span class="metric-value">A+</span>
+        </div>
+        <h3>Echo Brand</h3>
+        <p>Identity systems that look premium on any screen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact call-to-action -->
+  <section class="contact" id="contact">
+    <div class="contact-card">
+      <h2>Let’s Build Something Unreal</h2>
+      <p>Open to collabs, launches, and experimental design systems.</p>
+      <button class="primary-btn" type="button">Start a Project</button>
+    </div>
+  </section>
+
+  <section class="command-deck" id="system">
+    <div class="section-head">
+      <h2>Command Deck</h2>
+      <p>Multi-layer systems engineered for immersive personal branding.</p>
+    </div>
+    <div class="deck-grid">
+      <article class="deck-panel tilt-card">
+        <h3>Neural Identity Core</h3>
+        <p>Adaptive visual language that morphs between cinematic, minimal, and hyper-tech moods.</p>
+        <div class="panel-bars">
+          <div class="bar"><span style="--fill:94%"></span></div>
+          <div class="bar"><span style="--fill:88%"></span></div>
+          <div class="bar"><span style="--fill:97%"></span></div>
+        </div>
+      </article>
+      <article class="deck-panel stats-panel">
+        <h3>Live Metrics</h3>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-label">Animation Layers</span>
+            <span class="stat-value" data-count="72">0</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Interaction Nodes</span>
+            <span class="stat-value" data-count="340">0</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Visual Fidelity</span>
+            <span class="stat-value" data-count="99">0</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Creative Voltage</span>
+            <span class="stat-value" data-count="120">0</span>
+          </div>
+        </div>
+      </article>
+      <article class="deck-panel terminal-panel">
+        <h3>Console Stream</h3>
+        <div class="terminal-lines">
+          <p><span class="cmd">$ boot --aesthetic=cinematic</span><span class="ok">OK</span></p>
+          <p><span class="cmd">$ inject --motion=spectral</span><span class="ok">OK</span></p>
+          <p><span class="cmd">$ compile --brand=signature</span><span class="ok">OK</span></p>
+          <p><span class="cmd">$ deploy --impact=maximum</span><span class="ok">LIVE</span></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="neural-gallery" id="gallery">
+    <div class="section-head">
+      <h2>Neural Gallery</h2>
+      <p>Photo slots plus animated compositions. Replace any image with your final shots.</p>
+    </div>
+    <div class="gallery-grid">
+      <article class="gallery-card tilt-card">
+        <img src="abimages/logooo.png" alt="Replace with your project photo 1">
+        <div class="gallery-copy">
+          <h3>Photon Portrait Frame</h3>
+          <p>High-impact profile spotlight with reactive lighting and pulse edge effects.</p>
+        </div>
+      </article>
+      <article class="gallery-card tilt-card">
+        <img src="abimages/logooo-Photoroom.svg" alt="Replace with your project photo 2">
+        <div class="gallery-copy">
+          <h3>Signal Identity Panel</h3>
+          <p>Precision-crafted logo zone for branding reveals and signature takes.</p>
+        </div>
+      </article>
+      <article class="gallery-card tilt-card">
+        <img src="abimages/click.png" alt="Replace with your project photo 3">
+        <div class="gallery-copy">
+          <h3>Kinetic Teaser Card</h3>
+          <p>Micro-interaction based media slot designed for teaser previews.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="timeline-circuit" id="timeline">
+    <div class="section-head">
+      <h2>Chrono Circuit</h2>
+      <p>Your journey rendered as a futuristic timeline engine.</p>
+    </div>
+    <div class="timeline-track">
+      <article class="time-node reveal">
+        <span class="time-year">Phase 01</span>
+        <h3>Concept Ignition</h3>
+        <p>Crafted the first cinematic loader with synchronized draw and sonic pulse.</p>
+      </article>
+      <article class="time-node reveal">
+        <span class="time-year">Phase 02</span>
+        <h3>System Expansion</h3>
+        <p>Added modular sections, layered grids, and motion choreography for depth.</p>
+      </article>
+      <article class="time-node reveal">
+        <span class="time-year">Phase 03</span>
+        <h3>Identity Fusion</h3>
+        <p>Unified visuals, sound, and interaction into a signature personal ecosystem.</p>
+      </article>
+      <article class="time-node reveal">
+        <span class="time-year">Phase 04</span>
+        <h3>Future Launch</h3>
+        <p>Prepared for high-impact showcases with media-rich storytelling architecture.</p>
+      </article>
+    </div>
+  </section>
+  </div>
+</div>
+
+
+<!-- Audio assets for the intro + main theme -->
+<audio id="signature-sound" src="abimages/sssound.mp3" preload="auto"></audio>
+<audio id="whoosh-sound" src="abimages/whoosh.mp3" preload="auto"></audio>
+<audio id="out-sound" src="abimages/ouutt.mp3" preload="auto"></audio>
+<audio id="intro-theme" src="abimages/F1%20TV%20Theme%20(mp3cut.net)%20(1).mp3" preload="auto"></audio>
+<audio id="bg-theme" src="abimages/1234.mp3" preload="auto" loop></audio>
+
+
+
+
+<!-- Main interaction/animation script -->
+<script src="abscript.js">
+
+</script>
+
+
+</body>
+</html>
+
+

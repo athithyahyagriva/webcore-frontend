@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Athithya Mart Hyper Commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ecom.css">
+<style id=""codex-back-home-style"">
+  .codex-back-home {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 9999;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: rgba(255,255,255,0.92);
+    color: #111;
+    font: 600 14px/1.1 ""Space Grotesk"", ""Segoe UI"", sans-serif;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    backdrop-filter: blur(3px);
+  }
+  .codex-back-home:hover {
+    transform: translateY(-1px);
+    background: #fff;
+  }
+</style>
+</head>
+<body>
+  <a class="codex-back-home" href="../index.html" aria-label="Back to main website">Back</a>
+  <div id="page-loader" class="page-loader" aria-live="polite">
+    <div class="loader-core">
+      <div class="loader-grid">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <p>Loading Athithya Mart Hyper Commerce...</p>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="ecom.html"><span class="brand-chip">AM</span><span>Athithya Mart</span></a>
+        <div class="search-wrap"><input id="search-input" type="search" placeholder="Search 2400+ products, brands, categories"></div>
+        <div class="nav-actions">
+          <button class="btn" id="voice-search-btn" type="button">Voice Search</button>
+          <a class="btn" href="ecom-login.html">Buyer Login</a>
+          <a class="btn" href="ecom-seller-login.html">Seller Login</a>
+          <a class="btn" href="ecom-wishlist.html">Wishlist <span data-wishlist-count>0</span></a>
+          <a class="btn primary" href="ecom-checkout.html">Cart <span data-cart-count>0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="main-nav">
+      <div class="inner" id="main-nav-inner">
+        <a href="ecom.html" class="active">Marketplace</a>
+        <a href="ecom-orders.html">My Orders</a>
+        <a href="ecom-checkout.html">Checkout</a>
+        <a href="ecom-register.html">Register</a>
+        <a href="ecom-seller-dashboard.html">Seller Dashboard</a>
+        <a href="ecom-seller-products.html">Seller Products</a>
+        <a href="ecom-seller-orders.html">Seller Orders</a>
+      </div>
+    </nav>
+
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <p class="kicker">Light Theme Hyper Platform</p>
+        <h1>India's Mega Marketplace Experience with 2400+ Products</h1>
+        <p>Massive discovery system, 20 colorful categories, seller ecosystem, fast cart flow, and premium interactive shopping with rich motion effects.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#mega-catalog">Start Shopping</a>
+          <a class="btn" href="ecom-seller-dashboard.html">Become a Seller</a>
+        </div>
+        <div class="notice">In active build mode with rapid feature rollouts and visual upgrades.</div>
+      </div>
+      <div class="kpi-grid">
+        <article class="kpi-card"><span>Total Products</span><strong id="kpi-products">0</strong></article>
+        <article class="kpi-card"><span>Active Sellers</span><strong id="kpi-sellers">0</strong></article>
+        <article class="kpi-card"><span>Categories</span><strong id="kpi-categories">0</strong></article>
+        <article class="kpi-card"><span>Catalog Value</span><strong id="kpi-value">INR 0</strong></article>
+      </div>
+    </section>
+
+    <section class="ads-zone reveal">
+      <div class="ads-head">
+        <h2>Live Mega Deals</h2>
+        <p>Temporary campaign banners and limited time offers</p>
+      </div>
+      <div class="ad-marquee" id="ad-marquee"></div>
+    </section>
+
+    <section class="categories-zone reveal" id="categories-zone">
+      <div class="zone-head">
+        <h2>Shop By Category (20)</h2>
+        <p>Colorful category collections with visual identity</p>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+
+    <main class="page" id="mega-catalog">
+      <div class="layout">
+        <aside class="sidebar">
+          <section class="panel reveal slide-left">
+            <h3 class="section-title">Mega Filters</h3>
+            <div class="filter-group">
+              <label>Category</label>
+              <select id="filter-category"></select>
+            </div>
+            <div class="filter-group">
+              <label>Max Price (INR)</label>
+              <input id="filter-price" type="range" min="2000" max="300000" value="300000" step="500">
+            </div>
+            <div class="filter-group">
+              <label>Sort</label>
+              <select id="filter-sort">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price low to high</option>
+                <option value="price-desc">Price high to low</option>
+                <option value="rating-desc">Top rated</option>
+                <option value="new">Newest</option>
+              </select>
+            </div>
+          </section>
+
+          <section class="panel reveal slide-left">
+            <h3 class="section-title">Power Tools</h3>
+            <div class="simple-grid">
+              <button class="btn" id="save-filter-btn" type="button">Save Current Filters</button>
+              <button class="btn" id="reset-filter-btn" type="button">Reset Saved Filters</button>
+              <button class="btn" id="random-deal-btn" type="button">Jump To Random Deal</button>
+            </div>
+          </section>
+
+          <section class="panel reveal slide-left">
+            <h3 class="section-title">Platform Features</h3>
+            <div class="simple-grid" id="feature-list"></div>
+          </section>
+        </aside>
+
+        <section class="panel reveal slide-up">
+          <div class="catalog-head">
+            <h2 class="section-title">Hyper Catalog</h2>
+            <p id="result-meta">Loading products...</p>
+          </div>
+          <div class="tag-row" id="active-tags"></div>
+          <div id="product-list" class="product-grid"></div>
+          <div class="catalog-actions">
+            <button class="btn" id="load-more-btn" type="button">Load More Products</button>
+          </div>
+        </section>
+      </div>
+
+      <section class="intelligence-grid reveal">
+        <article class="panel intelligence-card" id="deal-zone">
+          <h3 class="section-title">Deal Countdown</h3>
+          <div class="mini-grid" id="deal-countdown-grid"></div>
+        </article>
+        <article class="panel intelligence-card">
+          <h3 class="section-title">Recently Viewed</h3>
+          <div class="mini-grid" id="recently-viewed-grid"></div>
+        </article>
+        <article class="panel intelligence-card">
+          <h3 class="section-title">Smart Recommendations</h3>
+          <div class="mini-grid" id="recommended-grid"></div>
+        </article>
+      </section>
+    </main>
+
+    <section class="feature-rail reveal">
+      <div class="rail-track">
+        <article>AI Discovery Engine</article>
+        <article>Seller Growth Studio</article>
+        <article>Dynamic Promotions</article>
+        <article>Cross-Category Bundles</article>
+        <article>One-Click Reorder</article>
+        <article>Realtime Stock Insights</article>
+        <article>Shipping Intelligence</article>
+        <article>Custom Storefront Themes</article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="inner">
+        <span>Athithya Mart Hyper Commerce</span>
+        <span>Large-scale buyer + seller ecosystem with multi-page workflows.</span>
+      </div>
+    </footer>
+  </div>
+
+  <div class="feature-toast" id="feature-toast" aria-live="polite"></div>
+
+  <div class="modal" id="quick-view-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="btn" id="close-quick-view" type="button">Close</button>
+      <div id="quick-view-content"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="compare-modal" aria-hidden="true">
+    <div class="modal-card wide">
+      <button class="btn" id="close-compare" type="button">Close</button>
+      <h3 class="section-title">Compare Products</h3>
+      <div id="compare-content" class="compare-grid"></div>
+    </div>
+  </div>
+
+  <div class="compare-dock" id="compare-dock" hidden>
+    <span id="compare-count-label">0 items selected</span>
+    <div>
+      <button class="btn" id="clear-compare-btn" type="button">Clear</button>
+      <button class="btn primary" id="open-compare-btn" type="button">Open Compare</button>
+    </div>
+  </div>
+
+  <script src="ecom.js"></script>
+  <script src="ecom-shared.js"></script>
+</body>
+</html>
+
+

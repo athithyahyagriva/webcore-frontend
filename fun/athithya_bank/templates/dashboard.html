@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% set title = 'Dashboard' %}
+{% block content %}
+<section class="hero small">
+  <h1>Welcome, {{ user['full_name'] }}</h1>
+  <p>Centralized dashboard for all your banking modules.</p>
+</section>
+<section class="grid-4">
+  <article class="metric"><h3>{{ stats.account_count }}</h3><p>Active Accounts</p></article>
+  <article class="metric"><h3>INR {{ '%.2f'|format(stats.total_balance) }}</h3><p>Total Balance</p></article>
+  <article class="metric"><h3>{{ stats.loan_count }}</h3><p>Loan Applications</p></article>
+  <article class="metric"><h3>{{ stats.investment_count }}</h3><p>Investments</p></article>
+</section>
+
+<section class="table-panel">
+  <h2>Account Snapshot</h2>
+  <table>
+    <thead><tr><th>Account No</th><th>Type</th><th>Branch</th><th>Status</th><th>Balance</th></tr></thead>
+    <tbody>
+      {% for a in accounts %}
+      <tr><td>{{ a['account_no'] }}</td><td>{{ a['account_type'] }}</td><td>{{ a['branch'] }}</td><td>{{ a['status'] }}</td><td>INR {{ '%.2f'|format(a['balance']) }}</td></tr>
+      {% else %}
+      <tr><td colspan="5">No accounts yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="table-panel">
+  <h2>Recent Transactions</h2>
+  <table>
+    <thead><tr><th>Time</th><th>Account</th><th>Type</th><th>Amount</th><th>Reference</th></tr></thead>
+    <tbody>
+      {% for t in recent_txns %}
+      <tr><td>{{ t['created_at'] }}</td><td>{{ t['account_no'] }}</td><td>{{ t['txn_type'] }}</td><td>INR {{ '%.2f'|format(t['amount']) }}</td><td>{{ t['reference'] }}</td></tr>
+      {% else %}
+      <tr><td colspan="5">No transactions available.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

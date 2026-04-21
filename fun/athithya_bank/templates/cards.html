@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% set title = 'Cards' %}
+{% block content %}
+<section class="split">
+  <article class="form-panel">
+    <h2>Apply Debit / Credit Card</h2>
+    <form method="post" class="form-grid two-col">
+      <input type="hidden" name="action" value="apply" />
+      <label>Account
+        <select name="account_id" required>
+          <option value="">Select</option>
+          {% for a in accounts %}
+          <option value="{{ a['id'] }}">{{ a['account_no'] }} | {{ a['account_type'] }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Card Type
+        <select name="card_type"><option>DEBIT</option><option>CREDIT</option></select>
+      </label>
+      <label>Credit Limit (for Credit Card)<input type="number" step="0.01" name="credit_limit" value="0" /></label>
+      <button class="btn" type="submit">Submit Card Request</button>
+    </form>
+  </article>
+
+  <article class="form-panel">
+    <h2>Block Existing Card</h2>
+    <form method="post" class="form-grid">
+      <input type="hidden" name="action" value="block" />
+      <label>Account
+        <select name="account_id" required>
+          <option value="">Select</option>
+          {% for a in accounts %}
+          <option value="{{ a['id'] }}">{{ a['account_no'] }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Card ID<input type="number" name="card_id" min="1" required /></label>
+      <button class="btn danger" type="submit">Block Card</button>
+    </form>
+  </article>
+</section>
+
+<section class="table-panel">
+  <h2>Card Requests & Status</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Account</th><th>Type</th><th>Status</th><th>Credit Limit</th><th>Created</th></tr></thead>
+    <tbody>
+      {% for c in cards %}
+      <tr><td>{{ c['id'] }}</td><td>{{ c['account_no'] }}</td><td>{{ c['card_type'] }}</td><td>{{ c['status'] }}</td><td>{{ c['credit_limit'] or '-' }}</td><td>{{ c['created_at'] }}</td></tr>
+      {% else %}
+      <tr><td colspan="6">No card records.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

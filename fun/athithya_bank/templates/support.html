@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% set title = 'Support' %}
+{% block content %}
+<section class="form-panel">
+  <h2>Support & Service Desk</h2>
+  <form method="post" class="form-grid two-col">
+    <label>Topic
+      <select name="topic"><option>Account Issue</option><option>Transaction Dispute</option><option>Loan Query</option><option>Card Problem</option><option>Investment Support</option><option>General Query</option></select>
+    </label>
+    <label class="full">Message<textarea name="message" rows="4" required></textarea></label>
+    <button class="btn" type="submit">Create Ticket</button>
+  </form>
+</section>
+
+<section class="table-panel">
+  <h2>Support Tickets</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Topic</th><th>Message</th><th>Status</th><th>Created</th></tr></thead>
+    <tbody>
+      {% for t in tickets %}
+      <tr><td>{{ t['id'] }}</td><td>{{ t['topic'] }}</td><td>{{ t['message'] }}</td><td>{{ t['status'] }}</td><td>{{ t['created_at'] }}</td></tr>
+      {% else %}
+      <tr><td colspan="5">No tickets yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

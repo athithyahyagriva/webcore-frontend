@@ -1,0 +1,136 @@
+﻿{
+  "bankName": "ANB",
+  "tagline": "",
+  "heroAds": [
+    "ANB Sovereign Secure Deposit - up to 8.60% p.a. for limited period.",
+    "ANB Women Entrepreneur Credit Program - priority approval across India.",
+    "ANB Home Loan Turbo - reduced processing fees and digital eligibility.",
+    "ANB Family Health Shield - cashless hospitalization network expansion.",
+    "ANB Global NRI Advantage - instant remittance support and premium desk."
+  ],
+  "adBanners": [
+    {
+      "title": "Premium Savings Growth Plan",
+      "subtitle": "Enhanced returns with flexible tenure and instant digital opening.",
+      "image": "ad1.webp",
+      "cta": "Explore Savings Offers",
+      "link": "bank-schemes.html"
+    },
+    {
+      "title": "Smart Home Loan Advantage",
+      "subtitle": "Fast pre-approval and simplified document verification journey.",
+      "image": "ad2.jpg",
+      "cta": "Apply Home Loan",
+      "link": "bank-loans.html"
+    },
+    {
+      "title": "Exclusive Card Rewards Festival",
+      "subtitle": "Premium cashback, lifestyle privileges, and travel reward upgrades.",
+      "image": "ad3.jpg",
+      "cta": "View Card Benefits",
+      "link": "bank-cards.html"
+    }
+  ],
+  "quickStats": [
+    { "label": "Customers", "value": "2.8 Cr+" },
+    { "label": "Branches", "value": "4,200+" },
+    { "label": "ATMs", "value": "17,000+" },
+    { "label": "Digital Uptime", "value": "99.98%" },
+    { "label": "Support", "value": "24x7" },
+    { "label": "States Covered", "value": "All India" }
+  ],
+  "accounts": [
+    {
+      "id": "savings-prime",
+      "name": "Prime Savings Account",
+      "category": "Savings",
+      "minBalance": 5000,
+      "interest": "3.75%",
+      "features": ["UPI & net banking", "Debit card", "SMS alerts", "Mobile cheque deposit"]
+    },
+    {
+      "id": "savings-zero",
+      "name": "Zero Balance Digital Savings",
+      "category": "Savings",
+      "minBalance": 0,
+      "interest": "3.25%",
+      "features": ["Paperless onboarding", "Virtual card", "UPI AutoPay", "Spending insights"]
+    },
+    {
+      "id": "current-pro",
+      "name": "Current Account Pro",
+      "category": "Current",
+      "minBalance": 25000,
+      "interest": "0%",
+      "features": ["Bulk NEFT/RTGS", "Payroll integration", "Vendor payouts", "POS settlement"]
+    },
+    {
+      "id": "senior-plus",
+      "name": "Senior Citizen Plus",
+      "category": "Savings",
+      "minBalance": 1000,
+      "interest": "4.25%",
+      "features": ["Priority branch desk", "Doorstep banking", "Higher FD rate", "Fraud guard"]
+    }
+  ],
+  "cards": [
+    { "name": "ANB Platinum Debit", "type": "Debit", "annualFee": 299, "benefits": ["Airport lounge", "Fuel surcharge waiver", "Domestic insurance"] },
+    { "name": "ANB Signature Debit", "type": "Debit", "annualFee": 599, "benefits": ["Higher ATM limit", "International usage", "Travel assistance"] },
+    { "name": "ANB Blue Credit", "type": "Credit", "annualFee": 999, "benefits": ["Reward points", "EMI convert", "Bill cashback"] },
+    { "name": "ANB Infinite Credit", "type": "Credit", "annualFee": 4999, "benefits": ["Global lounge", "Concierge", "Luxury offers", "Golf program"] }
+  ],
+  "loans": [
+    { "name": "Personal Loan", "rate": "10.25% onwards", "maxAmount": "INR 40L", "tenure": "12-72 months" },
+    { "name": "Home Loan", "rate": "8.35% onwards", "maxAmount": "INR 10Cr", "tenure": "Up to 30 years" },
+    { "name": "Vehicle Loan", "rate": "8.90% onwards", "maxAmount": "Up to 90% on-road", "tenure": "12-84 months" },
+    { "name": "Education Loan", "rate": "9.10% onwards", "maxAmount": "INR 1.5Cr", "tenure": "Up to 15 years" },
+    { "name": "MSME Working Capital", "rate": "11.50% onwards", "maxAmount": "INR 5Cr", "tenure": "Rolling" }
+  ],
+  "insurance": [
+    { "name": "Life Secure Shield", "type": "Life", "coverage": "Up to INR 2Cr" },
+    { "name": "Family Health Protect", "type": "Health", "coverage": "Up to INR 1Cr" },
+    { "name": "Motor Comprehensive", "type": "Motor", "coverage": "Own damage + third party" },
+    { "name": "Travel Protect Global", "type": "Travel", "coverage": "Medical + baggage + delay" }
+  ],
+  "investments": [
+    { "name": "Mutual Fund SIP Desk", "segment": "Funds", "note": "500+ schemes" },
+    { "name": "Direct Equity", "segment": "Share Market", "note": "NSE/BSE execution" },
+    { "name": "Sovereign Gold Bonds", "segment": "Government", "note": "Periodic issue access" },
+    { "name": "Fixed Income Bonds", "segment": "Debt", "note": "AAA and PSU bonds" },
+    { "name": "Retirement Portfolio", "segment": "Long Term", "note": "Goal advisory" }
+  ],
+  "services": [
+    "Cash deposit and withdrawal",
+    "Cheque book request",
+    "Passbook and statement download",
+    "KYC update",
+    "Address and nominee update",
+    "Card hotlisting",
+    "UPI and net banking reset",
+    "Stop cheque request",
+    "International remittance",
+    "Locker request"
+  ],
+  "branches": [
+    { "name": "ANB Corporate HQ", "city": "Chennai", "state": "Tamil Nadu", "ifsc": "ANB0001001", "phone": "+91 44 4000 1001" },
+    { "name": "ANB Financial District", "city": "Hyderabad", "state": "Telangana", "ifsc": "ANB0002071", "phone": "+91 40 4000 2071" },
+    { "name": "ANB Trade Center", "city": "Bengaluru", "state": "Karnataka", "ifsc": "ANB0003055", "phone": "+91 80 4000 3055" },
+    { "name": "ANB Metro Branch", "city": "Mumbai", "state": "Maharashtra", "ifsc": "ANB0004510", "phone": "+91 22 4000 4510" },
+    { "name": "ANB Capital Branch", "city": "New Delhi", "state": "Delhi", "ifsc": "ANB0005101", "phone": "+91 11 4000 5101" }
+  ],
+  "faqs": [
+    { "q": "How do I open a savings account?", "a": "Use account opening form with Aadhaar, PAN, and address proof. Video KYC supported." },
+    { "q": "Can I withdraw cash without debit card?", "a": "Cardless withdrawal is available at selected ANB ATMs via mobile OTP." },
+    { "q": "How to block a lost card?", "a": "Use card management panel, call helpline, or send SMS BLOCK to ANB-CARD." },
+    { "q": "Can I pre-close fixed deposits online?", "a": "Yes, pre-closure is available in deposits dashboard with applicable charges." },
+    { "q": "Do you support demat and trading?", "a": "Yes, ANB offers direct equity and demat onboarding through investments desk." }
+  ],
+  "compliance": [
+    "Regulated by Reserve Bank of India",
+    "Deposit Insurance as per DICGC norms",
+    "ISO 27001 aligned information security controls",
+    "Two-factor authentication for digital banking",
+    "AML and KYC compliance framework enabled"
+  ]
+}
+

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products | Athithya Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="commercial.css" />
+  <link rel="stylesheet" href="products.css" />
+  <link rel="stylesheet" href="mobile-shared.css"><style id=""codex-back-home-style"">
+  .codex-back-home {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 9999;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: rgba(255,255,255,0.92);
+    color: #111;
+    font: 600 14px/1.1 ""Space Grotesk"", ""Segoe UI"", sans-serif;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    backdrop-filter: blur(3px);
+  }
+  .codex-back-home:hover {
+    transform: translateY(-1px);
+    background: #fff;
+  }
+</style>
+</head>
+<body class="page-products">
+  <a class="codex-back-home" href="../index.html" aria-label="Back to main website">Back</a>
+  <div class="topline"><div class="container"><span>Product Advisory Desk: +91 44 7000 8890</span><span>Commercial Licensing for Enterprise Programs</span></div></div>
+  <header class="site-header"><div class="container nav-row"><a class="logo" href="startup.html"><span class="logo-mark">AS</span><span class="logo-text">Athithya Solutions</span></a><nav class="main-nav"><a href="startup.html">Home</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="company.html">Company</a><a href="contact.html">Contact</a></nav><div class="header-actions"><a class="btn ghost" href="contact.html">Pricing</a><a class="btn solid" href="contact.html">Schedule Demo</a></div></div></header>
+
+  <main>
+    <section class="page-hero"><div class="container wrap"><p class="eyebrow">Product Portfolio</p><h1>Commercial IT Products for Core Business Operations</h1><p>Deploy production-ready platforms for banking, commerce, data intelligence, and managed cloud security under one product ecosystem.</p></div></section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>Flagship Product Suites</h2><p>Modular deployment with enterprise-grade governance.</p></div>
+        <div class="grid-3">
+          <article class="card"><h3>AthithyaCore Banking Cloud</h3><p>Accounts, payments, lending, KYC, collections, and regulatory reporting stack.</p><div class="tag-list"><span class="tag">Core Banking</span><span class="tag">APIs</span><span class="tag">Audit</span></div></article>
+          <article class="card"><h3>AthithyaOps Command</h3><p>Observability, AIOps, SLA governance, and incident automation for distributed systems.</p><div class="tag-list"><span class="tag">AIOps</span><span class="tag">SRE</span><span class="tag">Reliability</span></div></article>
+          <article class="card"><h3>AthithyaData Intelligence</h3><p>Data pipelines, governance, BI workspaces, and ML-ready semantic layer.</p><div class="tag-list"><span class="tag">Data</span><span class="tag">BI</span><span class="tag">ML</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container product-highlight">
+        <div class="section-head"><h2>Interactive Pricing Estimator</h2><p>Quick commercial estimate for planning discussions.</p></div>
+        <form id="pricing-form" class="pricing-estimator">
+          <div class="est-grid">
+            <label>Estimated Users<input type="number" name="users" min="10" value="120" required /></label>
+            <label>License Tier<select name="tier" required><option value="starter">Starter</option><option value="growth" selected>Growth</option><option value="enterprise">Enterprise</option></select></label>
+            <div class="module-checks">
+              <label><input type="checkbox" name="module" value="analytics" checked /> Analytics</label>
+              <label><input type="checkbox" name="module" value="automation" checked /> Automation</label>
+              <label><input type="checkbox" name="module" value="risk" /> Risk Suite</label>
+              <label><input type="checkbox" name="module" value="compliance" /> Compliance</label>
+            </div>
+          </div>
+          <button class="btn solid" type="submit">Calculate Estimate</button>
+          <p id="pricing-result" class="est-result">Submit to see estimated pricing.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><div><h4>Athithya Solutions</h4><p>Product-led enterprise IT company.</p></div><div><h4>Sales</h4><p>products@athithya.solutions</p></div><div><h4>Next</h4><p><a href="services.html">View Services</a></p></div></div></footer>
+  <script src="commercial.js"></script>
+  <script src="products.js"></script>
+</body>
+</html>
+
+
+
+

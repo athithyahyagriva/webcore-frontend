@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Athithya Grand Hotels | Luxury Stays, Dining & Resorts</title>
+  <meta name="description" content="Explore Athithya Grand Hotels and navigate rooms, resorts, dining, offers, events, FAQ, and booking through dedicated pages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="hotel.css" />
+<style id=""codex-back-home-style"">
+  .codex-back-home {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 9999;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: rgba(255,255,255,0.92);
+    color: #111;
+    font: 600 14px/1.1 ""Space Grotesk"", ""Segoe UI"", sans-serif;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    backdrop-filter: blur(3px);
+  }
+  .codex-back-home:hover {
+    transform: translateY(-1px);
+    background: #fff;
+  }
+</style>
+</head>
+<body>
+  <a class="codex-back-home" href="../index.html" aria-label="Back to main website">Back</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="hotel.html">
+        <span class="brand-mark" aria-hidden="true">AH</span>
+        <span class="brand-text">Athithya Grand Hotels</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <a href="hotel-rooms.html">Rooms</a>
+        <a href="hotel-destinations.html">Hotels & Resorts</a>
+        <a href="hotel-dining.html">Dining</a>
+        <a href="hotel-offers.html">Offers</a>
+        <a href="hotel-events.html">Events</a>
+        <a href="hotel-faq.html">FAQ</a>
+      </nav>
+      <a class="cta" href="hotel-booking.html">Book Now</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="hero-overlay"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">5-Star Hospitality</p>
+          <h1>Stay Grand. Dine Royal. Celebrate in Style.</h1>
+          <p class="hero-text">Premium hotels and resorts crafted for luxury vacations, business travel, destination weddings, and unforgettable dining experiences.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="hotel-booking.html">Check Availability</a>
+            <a class="btn btn-outline" href="hotel-dining.html">Order Food</a>
+          </div>
+          <div class="hero-stats" id="hero-stats"></div>
+        </div>
+
+        <form class="hero-booking" id="quick-booking-form" action="hotel-booking.html" method="get">
+          <h2>Plan Your Luxury Stay</h2>
+          <label>Destination
+            <select name="destination" required>
+              <option value="">Select</option>
+              <option value="oceanfront">Oceanfront Grand Resort</option>
+              <option value="city">Athithya City Crown Hotel</option>
+              <option value="hills">Athithya Hills Retreat</option>
+              <option value="business">Athithya Business Bay Hotel</option>
+            </select>
+          </label>
+          <label>Check-In<input type="date" name="checkin" required /></label>
+          <label>Check-Out<input type="date" name="checkout" required /></label>
+          <label>Guests
+            <select name="guests" required>
+              <option value="">Select</option>
+              <option>1 Adult</option>
+              <option>2 Adults</option>
+              <option>2 Adults + 1 Child</option>
+              <option>2 Adults + 2 Children</option>
+              <option>4 Adults + Family</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-solid">Search Rooms</button>
+          <p class="hero-note">Best-rate promise for direct bookings.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-dark-strip">
+      <div class="container conversion-grid">
+        <a class="conversion-card" href="hotel-rooms.html"><h3>Room Categories</h3><p>Suites, villas, duplexes, family residences and executive stays.</p><span>Explore rooms</span></a>
+        <a class="conversion-card" href="hotel-dining.html"><h3>Royal Menu</h3><p>Interactive hotel-wise dining filters by cuisine and meal.</p><span>Open dining page</span></a>
+        <a class="conversion-card" href="hotel-offers.html"><h3>Offers & Booking</h3><p>Commercial packages, date availability and direct booking flow.</p><span>See offers</span></a>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Featured Properties</p>
+          <h2>Discover Our Luxury Accommodations</h2>
+          <p>Tap any image card to view hotel details or jump directly into booking.</p>
+        </div>
+        <div class="destination-grid" id="home-gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Navigate Features</p>
+          <h2>Each Hotel Feature Has Its Own Page</h2>
+          <p>Browse each hospitality section in a cleaner, dedicated workflow.</p>
+        </div>
+        <div class="destination-grid">
+          <a class="destination-card card-link" href="hotel-rooms.html"><h3>Rooms & Suites</h3><p>View all room classes with occupancy and pricing details.</p><span class="card-cta">Go to Rooms</span></a>
+          <a class="destination-card card-link" href="hotel-destinations.html"><h3>Hotels & Resorts</h3><p>Compare property types by travel style and destination vibe.</p><span class="card-cta">Go to Destinations</span></a>
+          <a class="destination-card card-link" href="hotel-dining.html"><h3>Dining & Food Orders</h3><p>Browse expanded menu and place room or table orders.</p><span class="card-cta">Go to Dining</span></a>
+          <a class="destination-card card-link" href="hotel-booking.html"><h3>Direct Booking Desk</h3><p>Check dates, availability and submit reservation request.</p><span class="card-cta">Go to Booking</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>Athithya Grand Hotels</h3><p>Luxury hospitality platform for direct bookings, premium dining, and world-class stays.</p></div>
+      <div><h4>Reservations</h4><p>+91 90000 88888</p><p>bookings@athithyagrand.com</p></div>
+      <div><h4>Address</h4><p>Oceanfront Boulevard, Bay District</p><p>24x7 Concierge Support</p></div>
+    </div>
+  </footer>
+
+  <script src="hotel.js"></script>
+</body>
+</html>
+
+

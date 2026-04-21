@@ -1,0 +1,205 @@
+{
+  "ticker": [
+    "NASDAQ-ready cloud architecture in 16 weeks",
+    "SOC2 + ISO27001 compliance accelerator available",
+    "24x7 managed SRE desk for mission-critical workloads",
+    "AI ops reducing incident response by 58%",
+    "Now onboarding global enterprise design partners",
+    "GovTech secure cloud rollout now open for strategic cohorts"
+  ],
+  "heroMeta": [
+    { "value": "99.1%", "label": "Release Success Rate" },
+    { "value": "56", "label": "Global Enterprise Programs" },
+    { "value": "18M+", "label": "Daily Automated Decisions" }
+  ],
+  "commandCenter": [
+    { "label": "Live API Traffic", "value": "4.2B/day" },
+    { "label": "Protected Endpoints", "value": "241,800" },
+    { "label": "Avg Latency", "value": "48 ms" },
+    { "label": "Incidents Mitigated", "value": "99.95%" }
+  ],
+  "trustLogos": [
+    "NEXBANK", "VITALMESH", "OMNIFREIGHT", "AURORA RETAIL", "MEDIGRID", "SKYWARE"
+  ],
+  "kpis": [
+    { "value": "18", "label": "Countries With Active Delivery" },
+    { "value": "540+", "label": "Engineers Across Product Pods" },
+    { "value": "2.3T", "label": "Annual Transaction Volume Enabled" },
+    { "value": "99.995%", "label": "Platform Reliability SLO" }
+  ],
+  "solutions": [
+    {
+      "title": "AI Operations Fabric",
+      "description": "Unified observability, anomaly detection, and auto-remediation for complex distributed systems.",
+      "tags": ["AIOps", "SRE", "Automation"]
+    },
+    {
+      "title": "Regulated Cloud Core",
+      "description": "Compliance-first cloud platform with policy-as-code and enterprise-grade access governance.",
+      "tags": ["Governance", "Security", "Cloud"]
+    },
+    {
+      "title": "Digital Banking Stack",
+      "description": "API-first microservices for accounts, payments, lending, onboarding, and risk intelligence.",
+      "tags": ["Fintech", "Payments", "Risk"]
+    },
+    {
+      "title": "Data Intelligence Mesh",
+      "description": "High-scale data orchestration and analytics for near real-time executive decisioning.",
+      "tags": ["Data", "BI", "Streaming"]
+    },
+    {
+      "title": "Commerce Modernization",
+      "description": "Resilient order, catalog, pricing, and fulfillment architecture for retail and B2B ecosystems.",
+      "tags": ["Retail", "Platform", "Omnichannel"]
+    },
+    {
+      "title": "Enterprise Experience Studio",
+      "description": "Conversion-focused digital experiences with performance optimization and design systems.",
+      "tags": ["UX", "Frontend", "Growth"]
+    }
+  ],
+  "blueprint": [
+    {
+      "title": "Sovereign Security Layer",
+      "description": "Identity, encryption, secrets, and policy enforcement across every workload boundary.",
+      "stage": "Layer 01"
+    },
+    {
+      "title": "Data Intelligence Layer",
+      "description": "Streaming ingestion, data contracts, governed warehouses, and AI model serving pipelines.",
+      "stage": "Layer 02"
+    },
+    {
+      "title": "Automation Orchestration Layer",
+      "description": "Workflow engines, event buses, and autonomous remediations for operational resilience.",
+      "stage": "Layer 03"
+    },
+    {
+      "title": "Experience Delivery Layer",
+      "description": "Web, mobile, partner APIs, and executive analytics experiences in one design system.",
+      "stage": "Layer 04"
+    }
+  ],
+  "industries": [
+    {
+      "name": "Banking & Fintech",
+      "title": "Core modernization for high-trust financial institutions",
+      "description": "Build compliant digital banking journeys, real-time fraud intelligence, and resilient payment infrastructure.",
+      "points": [
+        "Digital account onboarding and KYC workflows",
+        "Loan origination and underwriting automation",
+        "Fraud scoring and transaction monitoring"
+      ]
+    },
+    {
+      "name": "Healthcare Systems",
+      "title": "Secure care operations powered by interoperability",
+      "description": "Connect provider, payer, and patient ecosystems with secure data exchange and intelligent automation.",
+      "points": [
+        "Clinical data integration and workflow automation",
+        "HIPAA-aligned governance and audit visibility",
+        "Predictive scheduling and capacity optimization"
+      ]
+    },
+    {
+      "name": "Logistics & Mobility",
+      "title": "Real-time visibility for distributed transport networks",
+      "description": "Orchestrate fleet operations, route optimization, and predictive maintenance at national scale.",
+      "points": [
+        "Control tower dashboards with event intelligence",
+        "ETA forecasting and exception management",
+        "Telemetry ingestion and route optimization"
+      ]
+    },
+    {
+      "name": "Retail & Commerce",
+      "title": "Unified commerce platforms for global growth",
+      "description": "Accelerate merchandising, pricing, loyalty, and post-purchase journeys with high-availability architecture.",
+      "points": [
+        "Omnichannel order and inventory services",
+        "Dynamic pricing and promotion engines",
+        "Personalized recommendation systems"
+      ]
+    }
+  ],
+  "presence": [
+    {
+      "city": "Chennai Command Campus",
+      "detail": "Global engineering headquarters for cloud platform and transformation PMO.",
+      "focus": "Architecture, AI Delivery, Program Governance"
+    },
+    {
+      "city": "Bengaluru Product Hub",
+      "detail": "Product innovation teams building multi-tenant SaaS and analytics engines.",
+      "focus": "Product Engineering, UX Systems, DevEx"
+    },
+    {
+      "city": "Dubai Enterprise Cell",
+      "detail": "Regional advisory and client success operations for MENA enterprise programs.",
+      "focus": "Transformation Advisory, CXO Programs"
+    },
+    {
+      "city": "Singapore Reliability Center",
+      "detail": "Cross-region SRE and security operations for regulated digital infrastructure.",
+      "focus": "SRE, Security, Incident Intelligence"
+    },
+    {
+      "city": "London Strategy Office",
+      "detail": "Growth strategy, partnerships, and capital-market aligned platform consulting.",
+      "focus": "Strategy, Partnerships, Governance"
+    },
+    {
+      "city": "Toronto Innovation Studio",
+      "detail": "Rapid prototyping and next-gen AI product incubation programs.",
+      "focus": "R&D, AI Prototyping, GTM Experiments"
+    }
+  ],
+  "stories": [
+    {
+      "title": "National Bank Platform Rebuild",
+      "description": "Migrated 280+ services to cloud-native architecture and reduced major incidents by 71%.",
+      "meta": "Fintech | 11 Months | 31 Teams"
+    },
+    {
+      "title": "Healthcare Data Exchange Modernization",
+      "description": "Enabled secure patient-data exchange across 520+ hospitals with 99.995% uptime.",
+      "meta": "Healthcare | 16 Months | 42 Integrations"
+    },
+    {
+      "title": "Global Retail Checkout Acceleration",
+      "description": "Improved checkout conversion by 33% and reduced payment failure rates by 46%.",
+      "meta": "Commerce | 8 Months | 14 Countries"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Cloud Excellence Award 2025",
+      "description": "Recognized for resilient multi-cloud modernization in highly regulated sectors."
+    },
+    {
+      "title": "Enterprise Design System Honor",
+      "description": "Awarded for scalable UX architecture across large digital product suites."
+    },
+    {
+      "title": "AI Operations Innovation Prize",
+      "description": "Honored for autonomous incident response and AI-driven reliability programs."
+    },
+    {
+      "title": "Transformation Partner of the Year",
+      "description": "Recognized by enterprise clients for measurable value delivery at scale."
+    }
+  ],
+  "openings": [
+    { "role": "Principal Cloud Architect", "mode": "Hybrid | Chennai" },
+    { "role": "Senior AI Platform Engineer", "mode": "Hybrid | Bengaluru" },
+    { "role": "Product Designer (Enterprise UX)", "mode": "Remote | India" },
+    { "role": "Security Engineering Lead", "mode": "Onsite | Singapore" },
+    { "role": "Program Manager - Transformation", "mode": "Hybrid | Dubai" }
+  ],
+  "contactPoints": [
+    { "label": "Enterprise Hotline", "value": "+91 44 7000 8888" },
+    { "label": "Program Advisory", "value": "advisory@astranova.systems" },
+    { "label": "Partnership Desk", "value": "partners@astranova.systems" }
+  ]
+}

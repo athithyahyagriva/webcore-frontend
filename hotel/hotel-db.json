@@ -1,0 +1,78 @@
+{
+  "hotels": [
+    {"id":"oceanfront","name":"Oceanfront Grand Resort","location":"ECR Beach Road, Chennai, Tamil Nadu","description":"Private beach, sunset decks, premium water activities and destination dining.","image":"hotelimg/resort.jpg","gallery":["hotelimg/resort.jpg","hotelimg/ocgr.webp","hotelimg/roomimg2.jpg"]},
+    {"id":"city","name":"Athithya City Crown Hotel","location":"Nandi Hills Ridge, Bengaluru, Karnataka","description":"Skyline suites, rooftop dine-in, luxury shopping and nightlife access.","image":"hotelimg/Royalhotel.jpg","gallery":["hotelimg/Royalhotel.jpg","hotelimg/rooftop dine in.jpg","hotelimg/roomimg2.jpg"]},
+    {"id":"hills","name":"Athithya Hills Retreat","location":"Munnar Hills, Idukki, Kerala","description":"Nature villas, spa therapies, mountain views and wellness trails.","image":"hotelimg/hillhotel.webp","gallery":["hotelimg/hillhotel.webp","hotelimg/rooming1.jpg","hotelimg/roomimg2.jpg"]},
+    {"id":"business","name":"Athithya Business Bay Hotel","location":"HITEC City, Hyderabad, Telangana","description":"Executive floors, boardroom suites and fast airport business transit.","image":"hotelimg/hotel.jpg","gallery":["hotelimg/hotel.jpg","hotelimg/Royalhotel.jpg","hotelimg/roomimg2.jpg"]}
+  ],
+  "rooms": [
+    {"id":"royal-ocean-suite","name":"Royal Ocean Suite","price":18999,"capacity":"2 Adults + 2 Kids","size":"980 sq ft","view":"Panoramic Sea View","image":"hotelimg/roomimg2.jpg","amenities":["Butler Service","Private Deck","Jacuzzi","Premium Mini Bar"]},
+    {"id":"garden-villa","name":"Garden Villa","price":14999,"capacity":"2 Adults + 1 Kid","size":"760 sq ft","view":"Courtyard Garden","image":"hotelimg/rooming1.jpg","amenities":["Outdoor Sitout","Rain Shower","Smart Controls","Tea Bar"]},
+    {"id":"family-residence","name":"Family Residence","price":22999,"capacity":"4 Adults + 2 Kids","size":"1320 sq ft","view":"Lagoon + Skyline","image":"hotelimg/resort.jpg","amenities":["2 Bedrooms","Private Lounge","Dining Nook","Airport Transfer"]},
+    {"id":"royal-penthouse","name":"Royal Penthouse","price":38999,"capacity":"4 Adults","size":"1850 sq ft","view":"Skyline Panorama","image":"hotelimg/Royalhotel.jpg","amenities":["Private Pool Deck","Chef on Request","Concierge","Sunset Lounge"]},
+    {"id":"emerald-lagoon-villa","name":"Emerald Lagoon Villa","price":26999,"capacity":"3 Adults + 2 Kids","size":"1480 sq ft","view":"Lagoonfront","image":"hotelimg/ocgr.webp","amenities":["Lagoon Deck","Outdoor Jacuzzi","Private Butler","Evening High Tea"]},
+    {"id":"signature-honeymoon-suite","name":"Signature Honeymoon Suite","price":20999,"capacity":"2 Adults","size":"920 sq ft","view":"Sea + Sunset","image":"hotelimg/roomimg2.jpg","amenities":["Rose Decor","Bubble Bath","Private Dining Setup","Couple Spa Credit"]},
+    {"id":"business-executive-floor","name":"Executive Business Floor Suite","price":16999,"capacity":"2 Adults","size":"710 sq ft","view":"City Financial District","image":"hotelimg/hotel.jpg","amenities":["Boardroom Access","Express Laundry","Lounge Access","Airport Fast Transfer"]},
+    {"id":"presidential-crest-suite","name":"Presidential Crest Suite","price":55999,"capacity":"4 Adults","size":"2400 sq ft","view":"Ocean + Skyline","image":"hotelimg/resort.jpg","amenities":["Private Chef","In-room Bar","24x7 Butler","Helipad Transfer Assist"]},
+    {"id":"hillside-retreat-villa","name":"Hillside Retreat Villa","price":17999,"capacity":"2 Adults + 2 Kids","size":"1040 sq ft","view":"Mountain Valley","image":"hotelimg/hillhotel.webp","amenities":["Fireplace Lounge","Nature Balcony","Hot Tub","Guided Trail Access"]},
+    {"id":"grand-family-duplex","name":"Grand Family Duplex","price":28999,"capacity":"6 Adults + 2 Kids","size":"2100 sq ft","view":"Garden + Pool","image":"hotelimg/roomimg2.jpg","amenities":["Dual Living Areas","Kids Room","Pantry","Private Cabana"]}
+  ],
+  "foodMenu": [
+    {"id":"f1","title":"Royal Breakfast Platter","meal":"Breakfast","cuisine":"Continental","type":"Combo","price":720,"hotelIds":["oceanfront","city"]},
+    {"id":"f2","title":"Saffron Masala Omelette","meal":"Breakfast","cuisine":"Continental","type":"Eggs","price":420,"hotelIds":["city","business"]},
+    {"id":"f3","title":"Belgian Waffle Tower","meal":"Breakfast","cuisine":"Continental","type":"Bakery","price":510,"hotelIds":["oceanfront","city","hills"]},
+    {"id":"f4","title":"Mini Idli Ghee Podi","meal":"Breakfast","cuisine":"South Indian","type":"Tiffin","price":360,"hotelIds":["hills","business"]},
+    {"id":"f5","title":"Coastal Prawn Bisque","meal":"Lunch","cuisine":"Seafood","type":"Soup","price":560,"hotelIds":["oceanfront"]},
+    {"id":"f6","title":"Roasted Pumpkin Velvet Soup","meal":"Dinner","cuisine":"Continental","type":"Soup","price":430,"hotelIds":["city","hills"]},
+    {"id":"f7","title":"Garden Caesar Supreme","meal":"Lunch","cuisine":"Continental","type":"Salad","price":540,"hotelIds":["city","business"]},
+    {"id":"f8","title":"Mediterranean Quinoa Bowl","meal":"Lunch","cuisine":"Mediterranean","type":"Salad","price":610,"hotelIds":["oceanfront","hills"]},
+    {"id":"f9","title":"Truffle Mushroom Ravioli","meal":"Dinner","cuisine":"Italian","type":"Pasta","price":990,"hotelIds":["city","business"]},
+    {"id":"f10","title":"Alfredo Chicken Linguine","meal":"Dinner","cuisine":"Italian","type":"Pasta","price":1080,"hotelIds":["oceanfront","city"]},
+    {"id":"f11","title":"Saffron Risotto","meal":"Dinner","cuisine":"Italian","type":"Main Course","price":890,"hotelIds":["city","hills"]},
+    {"id":"f12","title":"Lamb Shank in Herb Jus","meal":"Dinner","cuisine":"Continental","type":"Main Course","price":1490,"hotelIds":["city","business"]},
+    {"id":"f13","title":"Paneer Shahenshah Tikka","meal":"Dinner","cuisine":"North Indian","type":"Main Course","price":920,"hotelIds":["oceanfront","hills","business"]},
+    {"id":"f14","title":"Coastal Herb Salmon","meal":"Dinner","cuisine":"Seafood","type":"Grill","price":1250,"hotelIds":["oceanfront"]},
+    {"id":"f15","title":"Charred Tiger Prawns","meal":"Dinner","cuisine":"Seafood","type":"Grill","price":1410,"hotelIds":["oceanfront","city"]},
+    {"id":"f16","title":"Smoked Cottage Cheese Steak","meal":"Dinner","cuisine":"Continental","type":"Grill","price":980,"hotelIds":["city","hills"]},
+    {"id":"f17","title":"Dum Hyderabadi Biryani","meal":"Lunch","cuisine":"North Indian","type":"Rice","price":840,"hotelIds":["business","city"]},
+    {"id":"f18","title":"Butter Chicken Royale","meal":"Dinner","cuisine":"North Indian","type":"Curry","price":930,"hotelIds":["business","city","oceanfront"]},
+    {"id":"f19","title":"Dal Makhani Slow Cooked","meal":"Dinner","cuisine":"North Indian","type":"Curry","price":640,"hotelIds":["hills","business"]},
+    {"id":"f20","title":"Chettinad Veg Curry","meal":"Lunch","cuisine":"South Indian","type":"Curry","price":620,"hotelIds":["oceanfront","hills"]},
+    {"id":"f21","title":"Woodfired Margherita Grande","meal":"Lunch","cuisine":"Italian","type":"Pizza","price":770,"hotelIds":["city","business"]},
+    {"id":"f22","title":"Truffle Chicken Pepperoni Pizza","meal":"Dinner","cuisine":"Italian","type":"Pizza","price":980,"hotelIds":["city"]},
+    {"id":"f23","title":"Chicken Satay with Peanut Dip","meal":"Dinner","cuisine":"Asian","type":"Starter","price":760,"hotelIds":["oceanfront","city"]},
+    {"id":"f24","title":"Thai Basil Veg Stir Fry","meal":"Lunch","cuisine":"Asian","type":"Main Course","price":740,"hotelIds":["city","business"]},
+    {"id":"f25","title":"Chocolate Dome Delight","meal":"Dessert","cuisine":"Desserts","type":"Dessert","price":480,"hotelIds":["oceanfront","city","hills","business"]},
+    {"id":"f26","title":"Saffron Rasmalai Tres Leches","meal":"Dessert","cuisine":"Fusion","type":"Dessert","price":560,"hotelIds":["oceanfront","city"]},
+    {"id":"f27","title":"Baked Cheesecake with Berries","meal":"Dessert","cuisine":"Continental","type":"Dessert","price":520,"hotelIds":["city","hills"]},
+    {"id":"f28","title":"Royal Kesari Falooda","meal":"Dessert","cuisine":"North Indian","type":"Dessert","price":460,"hotelIds":["business","hills"]},
+    {"id":"f29","title":"Sparkling Citrus Cooler","meal":"Beverages","cuisine":"Beverages","type":"Mocktail","price":290,"hotelIds":["oceanfront","city","hills","business"]},
+    {"id":"f30","title":"Tender Coconut Mojito","meal":"Beverages","cuisine":"Beverages","type":"Mocktail","price":320,"hotelIds":["oceanfront","hills"]},
+    {"id":"f31","title":"Single Origin Cappuccino","meal":"Beverages","cuisine":"Beverages","type":"Coffee","price":260,"hotelIds":["city","business"]},
+    {"id":"f32","title":"Signature Affogato","meal":"Beverages","cuisine":"Beverages","type":"Coffee","price":350,"hotelIds":["city","hills"]}
+  ],
+  "packages": [
+    {"name":"Royal Escape","nights":"2N/3D","price":42999,"includes":"Suite Stay, Breakfast, Spa Credit, Airport Transfers"},
+    {"name":"Family Celebration","nights":"3N/4D","price":69999,"includes":"Family Residence, Kids Club, Daily Activities, Dining Credit"},
+    {"name":"Honeymoon Signature","nights":"3N/4D","price":75999,"includes":"Ocean Suite, Candlelight Dinner, Couple Spa, Sunset Cruise"},
+    {"name":"Executive Retreat","nights":"2N/3D","price":58999,"includes":"Penthouse Access, Meeting Lounge, Chauffeur, Priority Concierge"},
+    {"name":"Grand Wedding Block","nights":"2N/3D","price":189999,"includes":"40 Guest Rooms, Banquet Setup, Catering Credits, Event Concierge"},
+    {"name":"Wellness Reboot","nights":"4N/5D","price":94999,"includes":"Villa Stay, Spa Therapies, Nutrition Menu, Yoga Sessions"}
+  ],
+  "kpis": [
+    {"label":"Rooms & Villas","value":"412"},
+    {"label":"Restaurants","value":"11"},
+    {"label":"Guest Rating","value":"4.9/5"},
+    {"label":"Event Venues","value":"18"},
+    {"label":"Concierge","value":"24x7"},
+    {"label":"Airport Access","value":"25 min"}
+  ],
+  "faq": [
+    {"q":"What is the check-in/check-out time?","a":"Check-in starts at 2:00 PM and check-out is at 11:00 AM. Early check-in and late checkout depend on occupancy and can be requested during booking."},
+    {"q":"Can I book both room and dining in advance?","a":"Yes. You can reserve rooms through the booking page and also place dining orders directly from the website menu."},
+    {"q":"Do you provide airport transfers?","a":"Yes. Shared and premium private transfers are available. You can add pickup/drop in the booking flow."},
+    {"q":"Are destination weddings and corporate events supported?","a":"Yes. We handle weddings, private celebrations, and corporate events with venue, catering, and stay block planning."},
+    {"q":"Do you have family-friendly room options?","a":"Yes. We offer family residences and duplex suites with higher occupancy and child-friendly services."}
+  ]
+}
+

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% set title = 'Login' %}
+{% block content %}
+<section class="form-panel">
+  <h1>Secure Login</h1>
+  <form method="post" class="form-grid">
+    <label>Email<input type="email" name="email" required /></label>
+    <label>Password<input type="password" name="password" required /></label>
+    <button class="btn" type="submit">Login</button>
+  </form>
+</section>
+{% endblock %}

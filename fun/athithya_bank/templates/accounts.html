@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% set title = 'Accounts' %}
+{% block content %}
+<section class="split">
+  <article class="form-panel">
+    <h2>Create Bank Account</h2>
+    <form method="post" class="form-grid two-col">
+      <input type="hidden" name="action" value="create" />
+      <label>Account Type<select name="account_type"><option>Savings</option><option>Current</option><option>Salary</option><option>NRI</option></select></label>
+      <label>Branch<input type="text" name="branch" value="Athithya Main Branch" required /></label>
+      <label>Initial Deposit<input type="number" step="0.01" name="initial_deposit" value="0" min="0" /></label>
+      <button class="btn" type="submit">Create Account</button>
+    </form>
+  </article>
+
+  <article class="form-panel">
+    <h2>Delete / Close Account</h2>
+    <form method="post" class="form-grid">
+      <input type="hidden" name="action" value="delete" />
+      <label>Select Account
+        <select name="account_id" required>
+          <option value="">Select</option>
+          {% for a in accounts if a['status'] == 'ACTIVE' %}
+          <option value="{{ a['id'] }}">{{ a['account_no'] }} | {{ a['account_type'] }} | INR {{ '%.2f'|format(a['balance']) }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <button class="btn danger" type="submit">Close Account</button>
+    </form>
+  </article>
+</section>
+
+<section class="table-panel">
+  <h2>All Accounts</h2>
+  <table>
+    <thead><tr><th>No</th><th>Type</th><th>Branch</th><th>Status</th><th>Balance</th><th>Created</th></tr></thead>
+    <tbody>
+      {% for a in accounts %}
+      <tr><td>{{ a['account_no'] }}</td><td>{{ a['account_type'] }}</td><td>{{ a['branch'] }}</td><td>{{ a['status'] }}</td><td>INR {{ '%.2f'|format(a['balance']) }}</td><td>{{ a['created_at'] }}</td></tr>
+      {% else %}
+      <tr><td colspan="6">No accounts yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

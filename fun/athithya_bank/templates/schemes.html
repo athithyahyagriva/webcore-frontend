@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% set title = 'Schemes' %}
+{% block content %}
+<section class="hero small">
+  <h1>Banking Schemes, Products, and Offers</h1>
+  <p>Comprehensive product catalog covering deposits, cards, loans, insurance, and wealth modules.</p>
+</section>
+
+{% for category, items in products.items() %}
+<section class="table-panel">
+  <h2>{{ category }}</h2>
+  <div class="grid-4">
+    {% for item in items %}
+    <article class="card">
+      <h3>{{ item }}</h3>
+      <p>Operationalized through Athithya Bank digital channels, branch network, and assisted support modules.</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+{% endblock %}

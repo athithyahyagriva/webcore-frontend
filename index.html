@@ -1,0 +1,460 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebCore | Web Developer</title>
+  <meta name="description" content="Modern, fast, and clean websites for small businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700&family=Sora:wght@500;600;700&family=Playfair+Display:wght@600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-loading">
+  <div class="site-loader" id="site-loader" aria-hidden="true">
+    <div class="site-loader__inner">
+      <div class="site-loader__logo-surface">
+        <img class="site-loader__logo" src="images/webcore transparent.png" alt="WebCore logo" />
+      </div>
+      <p class="site-loader__text">Transforming simple ideas into meaningful digital experiences.</p>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand brand-link" href="#about" aria-label="WebCore home">
+        <img class="brand-logo" src="images/webcore transparent.png" alt="WebCore logo" />
+      </a>
+      <nav class="menu">
+        <a href="#work">Our Work</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-panel-toggle" id="nav-panel-toggle" aria-label="Open navigation panel" aria-expanded="false">Menu</button>
+      <div class="nav-panel" id="nav-panel" aria-label="Navigation panel"></div>
+      <a class="btn ghost nav-cta" href="#contact">Build my website !</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+       
+            <div class="headline-box">
+              <h1 class="hero-title">
+                We build websites for
+              </h1>
+              <p class="hero-niche-line" aria-live="polite">
+                <span class="hero-niche-text" id="hero-niche-text">Businesses</span>
+              </p>
+              <p class="hero-tagline">
+                We handle everything from <span class="hero-tagline-emphasis">development</span> to <span class="hero-tagline-emphasis">hosting</span>, <span class="hero-tagline-emphasis">domain</span>, and <span class="hero-tagline-emphasis">maintenance</span> at affordable pricing.
+              </p>
+              <div class="hero-wave" aria-hidden="true">
+                <svg viewBox="-60 0 1320 120" preserveAspectRatio="none" role="presentation">
+                  <path d="M-60 70 C 140 150, 340 -10, 540 70 S 940 150, 1140 70 C 1180 50, 1220 20, 1260 0" />
+                </svg>
+              </div>
+            </div>
+            <div class="hero-graphics" id="hero-graphics" aria-hidden="true"></div>
+         
+        </div>
+      </div>
+      <div class="hero-ornaments" aria-hidden="true">
+        <span class="hero-shape hero-shape--dots hero-shape--sm hero-shape--dots-a"></span>
+        <span class="hero-shape hero-shape--dots hero-shape--xs hero-shape--dots-b"></span>
+        <span class="hero-shape hero-shape--dots hero-shape--md hero-shape--dots-c"></span>
+        <span class="hero-shape hero-shape--dots hero-shape--sm hero-shape--dots-d"></span>
+        <span class="hero-shape hero-shape--zig hero-shape--sm hero-shape--zig-a"></span>
+        <span class="hero-shape hero-shape--zig hero-shape--md hero-shape--zig-b"></span>
+        <span class="hero-shape hero-shape--zig hero-shape--xs hero-shape--zig-c"></span>
+        <span class="hero-shape hero-shape--zig hero-shape--sm hero-shape--zig-d"></span>
+        <span class="hero-shape hero-shape--ring hero-shape--md hero-shape--ring-a"></span>
+        <span class="hero-shape hero-shape--cross hero-shape--sm hero-shape--cross-a"></span>
+        <span class="hero-shape hero-shape--cross hero-shape--xs hero-shape--cross-b"></span>
+        <span class="hero-shape hero-shape--arc hero-shape--md hero-shape--arc-a"></span>
+        <span class="hero-shape hero-shape--diamond hero-shape--xs hero-shape--diamond-a"></span>
+        <span class="hero-shape hero-shape--diamond hero-shape--sm hero-shape--diamond-b"></span>
+        <span class="hero-shape hero-shape--chevron hero-shape--sm hero-shape--chevron-a"></span>
+        <span class="hero-shape hero-shape--chevron hero-shape--xs hero-shape--chevron-b"></span>
+        <span class="hero-shape hero-shape--loader hero-shape--sm hero-shape--loader-a"></span>
+        <span class="hero-shape hero-shape--loader hero-shape--xs hero-shape--loader-b"></span>
+        <span class="hero-shape hero-shape--loader hero-shape--sm hero-shape--loader-c"></span>
+        <span class="hero-shape hero-shape--bubble hero-shape--xs hero-shape--bubble-a"></span>
+        <span class="hero-shape hero-shape--bubble hero-shape--sm hero-shape--bubble-b"></span>
+        <span class="hero-shape hero-shape--bubble hero-shape--xs hero-shape--bubble-c"></span>
+        <span class="hero-shape hero-shape--code hero-shape--sm hero-shape--code-a"></span>
+        <span class="hero-shape hero-shape--code hero-shape--xs hero-shape--code-b"></span>
+        <span class="hero-shape hero-shape--code hero-shape--sm hero-shape--code-c"></span>
+        <span class="hero-shape hero-shape--bars hero-shape--sm hero-shape--bars-a"></span>
+        <span class="hero-shape hero-shape--bars hero-shape--xs hero-shape--bars-b"></span>
+        <span class="hero-shape hero-shape--angles hero-shape--sm hero-shape--angles-a"></span>
+        <span class="hero-shape hero-shape--angles hero-shape--xs hero-shape--angles-b"></span>
+      </div>
+      <div class="hero-cta-wrap">
+        <a class="hero-mini-cta" href="#work">View Our Work</a>
+        <a class="hero-cta" href="#contact">Build my Website !</a>
+        <a class="hero-mini-cta" href="#contact">Contact</a>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="section-svg-transition section-svg-transition--top" aria-hidden="true">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" role="presentation">
+          <path d="M0,60 L1200,60"></path>
+        </svg>
+      </div>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="pill">Samples/..</span>
+            <h2>Our Work</h2>
+          </div>
+          <p>Few selected projects that showcase my skills and experience. CLICK ON EACH TO VISIT!</p>
+        </div>
+        <div class="orbit-work" data-reveal>
+          <p class="orbit-tip orbit-tip-left orbit-tip-stacked">
+            <span class="orbit-tip-line">Click on</span>
+            <span class="orbit-tip-line">Each card</span>
+            <span class="orbit-tip-line">to visit</span>
+            <span class="orbit-tip-line">the website</span>
+          </p>
+
+          <div class="work-center">
+            <span class="work-center-label">OUR WORK</span>
+          </div>
+
+          <div class="orbit-wheel">
+            <div class="orbit-seat orbit-seat-1">
+              <a class="orbit-card" href="personal website/autobio.html" aria-label="Open my Personal Signature Website" target="_blank">
+                <span class="sample-badge">Portfolio</span>
+                <img src="images/sigweb.png" alt="Portfolio website screenshot" loading="lazy" />
+                <div class="orbit-card-body">
+                  <h4>Personal Website</h4>
+                  <p>A self-promotion website with standout animations, background music, and bold visual style.</p>
+                </div>
+                <div class="orbit-hover-reveal" aria-hidden="true">
+                  <h5>Featured Signature Build</h5>
+                  <p>Immersive storytelling layout with bold branding, custom motion, and personality-rich interactions.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="orbit-seat orbit-seat-2">
+              <a class="orbit-card" href="hotel/hotel.html" aria-label="Open Hotel Website" target="_blank">
+                <span class="sample-badge">Hospitality</span>
+                <img src="hotel/hotelimg/resort.jpg" alt="Luxury hotel resort preview" loading="lazy" />
+                <div class="orbit-card-body">
+                  <h4>Hotel Website</h4>
+                  <p>Royal light-themed resort platform with booking, dining, travel concierge, and room service systems.</p>
+                </div>
+                <div class="orbit-hover-reveal" aria-hidden="true">
+                  <h5>Luxury Hospitality Engine</h5>
+                  <p>Picture-heavy, premium experience with advanced forms, operations workflows, and guest-first design.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="orbit-seat orbit-seat-3">
+              <a class="orbit-card" href="school/school.html" aria-label="Open School and Institution website" target="_blank">
+                <span class="sample-badge">Education</span>
+                <img src="schoolimg/schi.jpg" alt="Mobile-first website preview" loading="lazy" />
+                <div class="orbit-card-body">
+                  <h4>School Website</h4>
+                  <p>A massive school website covering admissions, academics, campus life, and student success systems.</p>
+                </div>
+                <div class="orbit-hover-reveal" aria-hidden="true">
+                  <h5>Full Campus Ecosystem</h5>
+                  <p>Light-themed, image-rich portal with events, calendar, news, staff, boarding, careers, and placements.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="orbit-seat orbit-seat-4">
+              <a class="orbit-card" href="ecom/ecom.html" aria-label="Open E-commerce Shopping Site website" target="_blank">
+                <span class="progress-label">Under Progress</span>
+                <span class="sample-badge">E-commerce</span>
+                <img src="images/shopping.jpg" alt="E-commerce shopping site design" loading="lazy" />
+                <div class="orbit-card-body">
+                  <h4>E-commerce Shopping Site</h4>
+                  <p>Designed for product discovery, smooth checkout flow, and higher online sales conversion.</p>
+                </div>
+                <div class="orbit-hover-reveal" aria-hidden="true">
+                  <h5>Sales Flow Engine</h5>
+                  <p>Product-first structure with frictionless navigation and buyer confidence throughout checkout.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="orbit-seat orbit-seat-5">
+              <a class="orbit-card" href="startup/startup.html" aria-label="Open IT Startup Website" target="_blank">
+                <span class="sample-badge">Startup</span>
+                <img src="images/it.jpeg" alt="Enterprise IT startup website preview" loading="lazy" />
+                <div class="orbit-card-body">
+                  <h4>IT Startup Website</h4>
+                  <p>Massive enterprise startup platform with rich visual architecture, product stack, domain solutions, and high-scale contact funnel.</p>
+                </div>
+                <div class="orbit-hover-reveal" aria-hidden="true">
+                  <h5>Enterprise Growth Engine</h5>
+                  <p>Premium startup presence designed to look global, investor-ready, and built for large digital transformation deals.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="orbit-seat orbit-seat-6">
+              <a class="orbit-card" href="bank/bank.html" aria-label="Open Bank Website" target="_blank">
+                <span class="progress-label">Under Progress</span>
+                <span class="sample-badge">Banking</span>
+                <img src="images/bank.jpg" alt="Performance-optimized website preview" loading="lazy" />
+                <div class="orbit-card-body">
+                  <h4>Bank Website</h4>
+                  <p>Massive official banking portal with accounts, deposits, withdrawals, cards, loans, insurance, funds, and support systems.</p>
+                </div>
+                <div class="orbit-hover-reveal" aria-hidden="true">
+                  <h5>Official Banking Mega Portal</h5>
+                  <p>Database-driven full-scale bank platform with multi-page operations and enterprise-style workflows.</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+    </section>    <section id="contact">
+      <div class="section-svg-transition section-svg-transition--top" aria-hidden="true">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" role="presentation">
+          <path d="M0,98 C170,20 360,132 580,86 C790,42 1010,118 1200,60 L1200,0 L0,0 Z"></path>
+        </svg>
+      </div>
+      <div class="section-ornaments contact-ornaments" aria-hidden="true">
+        <span class="motion-shape motion-grid-sweep"></span>
+        <span class="motion-shape motion-aurora"></span>
+        <span class="motion-shape motion-beam beam-1"></span>
+        <span class="motion-shape motion-beam beam-2"></span>
+        <span class="motion-shape motion-triangle shape-1"></span>
+        <span class="motion-shape motion-triangle shape-2"></span>
+        <span class="motion-shape motion-triangle motion-triangle--outline shape-3"></span>
+        <span class="motion-shape motion-diamond shape-4"></span>
+        <span class="motion-shape motion-ring shape-5"></span>
+        <span class="motion-shape motion-dots shape-6"></span>
+        <span class="motion-shape motion-spark shape-7"></span>
+        <span class="motion-shape motion-hex shape-8"></span>
+        <span class="motion-shape motion-hex shape-9"></span>
+        <span class="motion-shape motion-plus shape-10"></span>
+        <span class="motion-shape motion-plus shape-11"></span>
+        <span class="motion-shape motion-triangle motion-triangle--outline shape-12"></span>
+        <span class="motion-shape motion-diamond shape-13"></span>
+      </div>
+      <div class="container">
+        <div class="build-title-banner" data-reveal>
+          <h2>GET YOUR WEBSITE BUILT</h2>
+        </div>
+
+        <div class="build-options" data-reveal>
+          <div class="build-option build-option-contact" data-card-link="contact-channels.html" role="link" tabindex="0" aria-label="Open contact channels page">
+            <div class="build-option-top">
+              <strong class="contact-title-band">CONNECT NOW</strong>
+            </div>
+            <hr class="build-separator" />
+            <p class="build-tagline">Contact us immediately to get your website built.</p>
+            <div class="contact-channel-grid">
+              <a class="contact-channel-btn" href="contact-whatsapp.html" aria-label="Open WhatsApp contact details page">
+                <img src="images/whatsapp.png" alt="WhatsApp" loading="lazy" />
+                <span class="contact-channel-name">WhatsApp</span>
+              </a>
+              <a class="contact-channel-btn" href="contact-instagram.html" aria-label="Open Instagram">
+                <img src="images/instagram.png" alt="Instagram" loading="lazy" />
+                <span class="contact-channel-name">Instagram</span>
+              </a>
+              <a class="contact-channel-btn" href="contact-discord.html" aria-label="Open Discord">
+                <img src="images/discord.webp" alt="Discord" loading="lazy" />
+                <span class="contact-channel-name">Discord</span>
+              </a>
+              <a class="contact-channel-btn" href="contact-email.html" aria-label="Send Email">
+                <img src="images/mail.webp" alt="Email" loading="lazy" />
+                <span class="contact-channel-name">Email</span>
+              </a>
+              <a class="contact-channel-btn" href="contact-phone.html" aria-label="Call phone number">
+                <img src="images/phone.png" alt="Phone" loading="lazy" />
+                <span class="contact-channel-name">Phone</span>
+              </a>
+            </div>
+          </div>
+
+          <button class="build-option build-option-request" id="request-option-trigger" type="button" aria-controls="request-website" aria-expanded="false" aria-label="Open plans and pricing section">
+            <div class="build-option-top">
+              <strong class="estimate-title-band">PLANS AND PRICING</strong>
+            </div>
+            <hr class="build-separator" />
+            <p class="build-tagline">Get a clear quote based on your website needs.</p>
+            <hr class="build-separator build-separator-soft" />
+            <span class="build-cta-line">Open Estimate</span>
+            <p class="build-note-line">Premium looking websites at affordable pricing.</p>
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="request-website" class="request-section">
+      <div class="container request-shell">
+        <button class="request-toggle" id="request-toggle" type="button" aria-controls="request-form-wrap" aria-expanded="false">
+          <span class="request-title">Plans And Pricing</span>
+          <span class="request-arrow" aria-hidden="true">▼</span>
+        </button>
+
+        <div id="request-form-wrap" class="request-form-wrap">
+          <div class="request-form">
+            <div class="pricing-grid" id="pricing-grid"></div>
+            <div class="pricing-cta-wrap">
+              <a class="pricing-cta-btn" id="pricing-contact-cta" href="#contact">GET YOUR WEBSITE</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="section-svg-transition section-svg-transition--top section-svg-transition--zigzag" aria-hidden="true">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" role="presentation">
+          <path d="M0,70 L20,18 L40,70 L60,18 L80,70 L100,18 L120,70 L140,18 L160,70 L180,18 L200,70 L220,18 L240,70 L260,18 L280,70 L300,18 L320,70 L340,18 L360,70 L380,18 L400,70 L420,18 L440,70 L460,18 L480,70 L500,18 L520,70 L540,18 L560,70 L580,18 L600,70 L620,18 L640,70 L660,18 L680,70 L700,18 L720,70 L740,18 L760,70 L780,18 L800,70 L820,18 L840,70 L860,18 L880,70 L900,18 L920,70 L940,18 L960,70 L980,18 L1000,70 L1020,18 L1040,70 L1060,18 L1080,70 L1100,18 L1120,70 L1140,18 L1160,70 L1180,18 L1200,70"></path>
+        </svg>
+      </div>
+      <div class="section-ornaments why-ornaments" aria-hidden="true">
+        <span class="motion-shape motion-grid-sweep"></span>
+        <span class="motion-shape motion-aurora"></span>
+        <span class="motion-shape motion-beam beam-1"></span>
+        <span class="motion-shape motion-beam beam-2"></span>
+        <span class="motion-shape motion-triangle shape-1"></span>
+        <span class="motion-shape motion-triangle shape-2"></span>
+        <span class="motion-shape motion-triangle motion-triangle--outline shape-3"></span>
+        <span class="motion-shape motion-diamond shape-4"></span>
+        <span class="motion-shape motion-ring shape-5"></span>
+        <span class="motion-shape motion-dots shape-6"></span>
+        <span class="motion-shape motion-spark shape-7"></span>
+        <span class="motion-shape motion-triangle shape-8"></span>
+        <span class="motion-shape motion-hex shape-9"></span>
+        <span class="motion-shape motion-hex shape-10"></span>
+        <span class="motion-shape motion-plus shape-11"></span>
+        <span class="motion-shape motion-plus shape-12"></span>
+        <span class="motion-shape motion-triangle motion-triangle--outline shape-13"></span>
+        <span class="motion-shape motion-diamond shape-14"></span>
+      </div>
+      <div class="container">
+        <div class="why-head" data-reveal>
+          <span class="pill">Why us?</span>
+          <h2>Why us?</h2>
+          <p>Everything you need to launch and grow online, handled in one place.</p>
+        </div>
+        <div class="why-grid">
+          <article class="why-card why-card--amber" data-reveal>
+            <div class="why-card-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="presentation">
+                <rect x="11" y="14" width="42" height="32" rx="8"></rect>
+                <path d="M20 14v-3a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v3"></path>
+                <path d="M11 30h42"></path>
+                <path d="M32 30v16"></path>
+              </svg>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>Quick turnaround in 2-5 days depending on project complexity.</p>
+          </article>
+          <article class="why-card why-card--mint" data-reveal>
+            <div class="why-card-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="presentation">
+                <path d="M14 44l11-14 9 8 16-20"></path>
+                <circle cx="14" cy="44" r="3"></circle>
+                <circle cx="25" cy="30" r="3"></circle>
+                <circle cx="34" cy="38" r="3"></circle>
+                <circle cx="50" cy="18" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Modern Design</h3>
+            <p>Clean, bold layouts that look premium and keep users engaged.</p>
+          </article>
+          <article class="why-card why-card--sky" data-reveal>
+            <div class="why-card-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="presentation">
+                <rect x="10" y="12" width="44" height="40" rx="7"></rect>
+                <path d="M22 12v40M42 12v40M10 28h44M10 40h44"></path>
+              </svg>
+            </div>
+            <h3>Fully Responsive</h3>
+            <p>Websites that work smoothly across mobile, tablet, and desktop.</p>
+          </article>
+          <article class="why-card why-card--rose" data-reveal>
+            <div class="why-card-visual" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="presentation">
+                <path d="M32 51S15 40 15 26a9 9 0 0 1 16-6l1 2 1-2a9 9 0 0 1 16 6c0 14-17 25-17 25z"></path>
+                <path d="M22 36h20"></path>
+              </svg>
+            </div>
+            <h3>Affordable Pricing</h3>
+            <p>Business-friendly pricing with full support from build to launch.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="why-about-wave-transition" aria-hidden="true">
+        <svg viewBox="0 0 1200 130" preserveAspectRatio="none" role="presentation">
+          <path class="why-about-wave-depth"
+            d="M0,0 V34 Q50,114 100,34 T200,34 T300,34 T400,34 T500,34 T600,34 T700,34 T800,34 T900,34 T1000,34 T1100,34 T1200,34 V0 Z" />
+          <path class="why-about-wave-base"
+            d="M0,0 V26 Q50,116 100,26 T200,26 T300,26 T400,26 T500,26 T600,26 T700,26 T800,26 T900,26 T1000,26 T1100,26 T1200,26 V0 Z" />
+          <path class="why-about-wave-shade"
+            d="M0,0 V28 Q50,98 100,28 T200,28 T300,28 T400,28 T500,28 T600,28 T700,28 T800,28 T900,28 T1000,28 T1100,28 T1200,28 V0 Z" />
+          <path class="why-about-wave-rim"
+            d="M0,27 Q50,11 100,27 T200,27 T300,27 T400,27 T500,27 T600,27 T700,27 T800,27 T900,27 T1000,27 T1100,27 T1200,27" />
+          <path class="why-about-wave-highlight"
+            d="M0,22 Q50,4 100,22 T200,22 T300,22 T400,22 T500,22 T600,22 T700,22 T800,22 T900,22 T1000,22 T1100,22 T1200,22" />
+        </svg>
+      </div>
+      <div class="container">
+        <h2 class="about-title-main">About Us</h2>
+        <div id="employees-container" aria-live="polite"></div>
+      </div>
+      <div class="footer-wave-transition" aria-hidden="true">
+        <svg viewBox="0 0 1200 130" preserveAspectRatio="none" role="presentation">
+          <path
+            d="M0,72 Q20,46 40,72 T80,72 T120,72 T160,72 T200,72 T240,72 T280,72 T320,72 T360,72 T400,72 T440,72 T480,72 T520,72 T560,72 T600,72 T640,72 T680,72 T720,72 T760,72 T800,72 T840,72 T880,72 T920,72 T960,72 T1000,72 T1040,72 T1080,72 T1120,72 T1160,72 T1200,72 V130 H0 Z" />
+          <path
+            d="M0,84 Q30,60 60,84 T120,84 T180,84 T240,84 T300,84 T360,84 T420,84 T480,84 T540,84 T600,84 T660,84 T720,84 T780,84 T840,84 T900,84 T960,84 T1020,84 T1080,84 T1140,84 T1200,84 V130 H0 Z" />
+        </svg>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell" data-reveal>
+      <a class="footer-brand" href="#top" aria-label="WebCore home">
+        <img class="footer-logo" src="images/Webcore white.png" alt="WebCore logo" />
+        <span class="footer-brand-divider" aria-hidden="true"></span>
+        <span class="footer-brand-founded">Founded By Athithya Hyagriva</span>
+      </a>
+
+      <div class="footer-meta">
+        <span>© 2026 WebCore. All rights reserved.</span>
+      </div>
+
+      <div class="footer-actions">
+        <a class="footer-top-btn" href="#top">Back to top</a>
+        <a class="footer-contact-btn" href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="submit-overlay" id="submit-overlay" aria-hidden="true">
+    <div class="submit-overlay__inner" role="status" aria-live="polite">
+      <div class="submit-overlay__spinner" aria-hidden="true"></div>
+      <p class="submit-overlay__line submit-overlay__line--loading">Submitting your request...</p>
+      <p class="submit-overlay__line submit-overlay__line--success">Request received. Our team will contact you shortly.</p>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

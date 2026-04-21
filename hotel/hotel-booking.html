@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Your Stay | Athithya Grand Hotels</title>
+  <meta name="description" content="Check room availability, compare suite and resort options, and confirm your stay with Athithya Grand Hotels." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="hotel.css" />
+<style id=""codex-back-home-style"">
+  .codex-back-home {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 9999;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: rgba(255,255,255,0.92);
+    color: #111;
+    font: 600 14px/1.1 ""Space Grotesk"", ""Segoe UI"", sans-serif;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    backdrop-filter: blur(3px);
+  }
+  .codex-back-home:hover {
+    transform: translateY(-1px);
+    background: #fff;
+  }
+</style>
+</head>
+<body>
+  <a class="codex-back-home" href="../index.html" aria-label="Back to main website">Back</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="hotel.html">
+        <span class="brand-mark" aria-hidden="true">AH</span>
+        <span class="brand-text">Athithya Grand Hotels</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <a href="hotel-rooms.html">Rooms</a>
+        <a href="hotel-destinations.html">Destinations</a>
+        <a href="hotel-dining.html">Dining</a>
+        <a href="hotel-offers.html">Offers</a>
+        <a href="hotel-events.html">Events</a>
+        <a href="hotel-faq.html">FAQ</a>
+      </nav>
+
+      <a class="cta" href="hotel.html">Back to Hotel</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero booking-hero" id="top">
+      <div class="hero-overlay"></div>
+      <div class="container booking-hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Direct Booking Desk</p>
+          <h1>Choose Hotel, Check Dates, Reserve Fast</h1>
+          <p class="hero-text">Booking is now simpler. Pick your hotel from cards below, confirm dates, then submit final reservation.</p>
+          <div class="hero-stats" id="hero-stats"></div>
+        </div>
+        <article class="booking-highlight-card">
+          <h2>Easy 3-Step Booking</h2>
+          <ul>
+            <li>Select your hotel from image cards</li>
+            <li>Check dates and room availability</li>
+            <li>Submit guest details for confirmation</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Choose Property</p>
+          <h2>See Hotel Photos Before You Book</h2>
+          <p>Each property card includes its location and image preview. Click "Select & Book" to prefill your booking form.</p>
+        </div>
+        <div class="destination-grid" id="booking-hotel-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="availability">
+      <div class="container booking-layout">
+        <form class="panel panel-form" id="availability-form" aria-label="Availability Check Form">
+          <h2>Availability Check</h2>
+          <div class="form-grid">
+            <label>Destination
+              <select name="destination" required>
+                <option value="">Select destination</option>
+                <option value="oceanfront">Oceanfront Grand Resort</option>
+                <option value="city">Athithya City Crown Hotel</option>
+                <option value="hills">Athithya Hills Retreat</option>
+                <option value="business">Athithya Business Bay Hotel</option>
+              </select>
+            </label>
+            <label>Stay Type
+              <select name="stay_type" required>
+                <option value="">Select stay type</option>
+                <option>Luxury Hotel</option>
+                <option>Family Resort</option>
+                <option>Couple Retreat</option>
+                <option>Business Stay</option>
+                <option>Celebration Package</option>
+              </select>
+            </label>
+            <label>Check-In<input name="checkin" type="date" required /></label>
+            <label>Check-Out<input name="checkout" type="date" required /></label>
+            <label>Adults
+              <select name="adults" required>
+                <option value="">Select</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6+</option>
+              </select>
+            </label>
+            <label>Children
+              <select name="children">
+                <option>0</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4+</option>
+              </select>
+            </label>
+            <label>Room Preference
+              <select name="room_choice" id="room-choice" required>
+                <option value="">Select Room</option>
+              </select>
+            </label>
+            <label>Package Preference
+              <select name="package_choice" id="package-choice">
+                <option value="">Select Package</option>
+              </select>
+            </label>
+            <label>Meal Plan
+              <select name="meal_plan">
+                <option>Bed & Breakfast</option>
+                <option>Half Board</option>
+                <option>Full Board</option>
+                <option>All Inclusive</option>
+              </select>
+            </label>
+            <label>Airport Transfer
+              <select name="transfer">
+                <option>Not Required</option>
+                <option>Pickup</option>
+                <option>Drop</option>
+                <option>Pickup + Drop</option>
+              </select>
+            </label>
+            <label class="span-2">Special Request<textarea name="special_requests" rows="4" placeholder="Room decor, diet, allergies, celebration setup, accessibility support"></textarea></label>
+          </div>
+          <button type="submit" class="btn btn-solid">Check Live Availability</button>
+          <p class="status" id="availability-status" aria-live="polite"></p>
+        </form>
+
+        <article class="panel panel-info availability-panel">
+          <h3>Availability Summary</h3>
+          <p id="availability-result">Choose dates and click "Check Live Availability" to view room and package availability.</p>
+          <div class="availability-list" id="availability-list"></div>
+          <a class="btn btn-solid" href="#reservation">Continue to Reservation</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-gold" id="reservation">
+      <div class="container booking-layout">
+        <article class="panel panel-info">
+          <p class="eyebrow">Reservation Form</p>
+          <h2>Confirm Your Booking Request</h2>
+          <p>Submit your final guest details and our reservations team will confirm your booking with pricing and payment link.</p>
+          <ul>
+            <li>Immediate booking acknowledgement</li>
+            <li>Dedicated reservation support</li>
+            <li>Flexible event and family customization</li>
+            <li>Pre-arrival concierge coordination</li>
+          </ul>
+          <p class="status" id="booking-status" aria-live="polite"></p>
+        </article>
+
+        <form class="panel panel-form" id="booking-form" aria-label="Final Room Booking Form">
+          <h3>Guest Details</h3>
+          <div class="form-grid">
+            <label>Primary Guest Name<input name="guest_name" type="text" required /></label>
+            <label>Email<input name="email" type="email" required /></label>
+            <label>Phone Number<input name="phone" type="tel" required /></label>
+            <label>City<input name="city" type="text" required /></label>
+            <label>Country<input name="country" type="text" required /></label>
+            <label>Estimated Arrival Time<input name="arrival_time" type="time" /></label>
+            <label>Preferred Property
+              <select name="property_type" id="property-type" required>
+                <option value="">Select</option>
+                <option>Oceanfront Grand Resort</option>
+                <option>Athithya City Crown Hotel</option>
+                <option>Athithya Hills Retreat</option>
+                <option>Athithya Business Bay Hotel</option>
+              </select>
+            </label>
+            <label>Payment Intent
+              <select name="payment_intent" required>
+                <option value="">Select</option>
+                <option>Pay now</option>
+                <option>Pay at hotel</option>
+                <option>Corporate billing</option>
+              </select>
+            </label>
+            <label class="span-2">Additional Notes<textarea name="notes" rows="4" placeholder="Any final details for the reservations team"></textarea></label>
+          </div>
+          <button type="submit" class="btn btn-solid">Submit Final Booking Request</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Room Comparison</p>
+          <h2>Compare and Pick the Right Space</h2>
+          <p>High-demand room categories across hotels and resorts.</p>
+        </div>
+        <div class="rooms-grid" id="booking-room-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Athithya Grand Hotels</h3>
+        <p>Luxury hospitality platform for direct bookings, premium dining, and world-class stays.</p>
+      </div>
+      <div>
+        <h4>Reservations</h4>
+        <p>+91 90000 88888</p>
+        <p>bookings@athithyagrand.com</p>
+      </div>
+      <div>
+        <h4>Address</h4>
+        <p>Oceanfront Boulevard, Bay District</p>
+        <p>24x7 Concierge Support</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="hotel.js"></script>
+</body>
+</html>
+
+

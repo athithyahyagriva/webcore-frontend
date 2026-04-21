@@ -1,0 +1,38 @@
+/* Case studies: analytic report style */
+.page-cases .page-hero .wrap {
+  background: #12697a;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.filter-btn {
+  border: 1px solid #9ad0db;
+  border-radius: 999px;
+  background: #f0fbfd;
+  color: #1f6371;
+  padding: 7px 12px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filter-btn.is-active {
+  background: #00a9c7;
+  color: #fff;
+  border-color: #00a9c7;
+}
+
+.case-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.case-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(20, 74, 97, 0.14);
+}

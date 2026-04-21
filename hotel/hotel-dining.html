@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dining | Athithya Grand Hotels</title>
+  <meta name="description" content="Order gourmet food online from Athithya Grand Hotels." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="hotel.css" />
+<style id=""codex-back-home-style"">
+  .codex-back-home {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 9999;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: rgba(255,255,255,0.92);
+    color: #111;
+    font: 600 14px/1.1 ""Space Grotesk"", ""Segoe UI"", sans-serif;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    backdrop-filter: blur(3px);
+  }
+  .codex-back-home:hover {
+    transform: translateY(-1px);
+    background: #fff;
+  }
+</style>
+</head>
+<body>
+  <a class="codex-back-home" href="../index.html" aria-label="Back to main website">Back</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="hotel.html"><span class="brand-mark" aria-hidden="true">AH</span><span class="brand-text">Athithya Grand Hotels</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <a href="hotel-rooms.html">Rooms</a>
+        <a href="hotel-destinations.html">Hotels & Resorts</a>
+        <a href="hotel-dining.html">Dining</a>
+        <a href="hotel-offers.html">Offers</a>
+        <a href="hotel-events.html">Events</a>
+        <a href="hotel-faq.html">FAQ</a>
+      </nav>
+      <a class="cta" href="hotel-booking.html">Book Now</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Royal Interactive Menu</p>
+          <h2>Filter by Hotel, Meal, Cuisine, and Food Type</h2>
+          <p>Build your order exactly the way guests choose in premium properties.</p>
+        </div>
+
+        <div class="menu-controls">
+          <label>Hotel<select id="menu-hotel-filter"><option value="all">All Hotels</option></select></label>
+          <label>Meal Slot<select id="menu-meal-filter"><option value="All">All Meals</option></select></label>
+          <label>Cuisine<select id="menu-cuisine-filter"><option value="All">All Cuisines</option></select></label>
+        </div>
+
+        <div class="destination-grid" id="menu-hotel-cards"></div>
+        <div class="menu-filters" id="menu-filters"></div>
+
+        <div class="dining-layout">
+          <div class="menu-grid" id="menu-grid"></div>
+
+          <aside class="panel cart-panel">
+            <h3>Order Basket</h3>
+            <div id="order-lines" class="order-lines"></div>
+            <p class="cart-total">Total: <strong id="food-total">INR 0</strong></p>
+
+            <form id="food-order-form" class="mini-form" aria-label="Food Order Form">
+              <label>Room / Table Number<input name="room_number" type="text" required /></label>
+              <label>Guest Name<input name="guest" type="text" required /></label>
+              <label>Delivery Preference<select name="delivery_slot"><option>ASAP</option><option>Within 30 minutes</option><option>Within 60 minutes</option><option>Dinner Service Slot</option></select></label>
+              <label>Instruction<textarea name="delivery_notes" rows="3" placeholder="No onion, less spice, allergies, etc."></textarea></label>
+              <button type="submit" class="btn btn-solid">Place Food Order</button>
+              <p class="status" id="food-status" aria-live="polite"></p>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>Athithya Grand Hotels</h3><p>Luxury hospitality platform for direct bookings, premium dining, and world-class stays.</p></div>
+      <div><h4>Reservations</h4><p>+91 90000 88888</p><p>bookings@athithyagrand.com</p></div>
+      <div><h4>Address</h4><p>Oceanfront Boulevard, Bay District</p><p>24x7 Concierge Support</p></div>
+    </div>
+  </footer>
+
+  <script src="hotel.js"></script>
+</body>
+</html>
+
+

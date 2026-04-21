@@ -1,0 +1,5 @@
+[
+  {"sellerId":"SLR-001","storeName":"Athithya Official","owner":"Athithya Hyagriva","rating":4.9,"products":54,"city":"Chennai"},
+  {"sellerId":"SLR-002","storeName":"Orbit Devices","owner":"Sree Kumar","rating":4.7,"products":31,"city":"Bengaluru"},
+  {"sellerId":"SLR-003","storeName":"Pulse Digital","owner":"Ananya R","rating":4.6,"products":28,"city":"Hyderabad"}
+]

@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% set title = 'Home' %}
+{% block content %}
+<section class="hero">
+  <h1>Athithya Enormous Bank - Integrated Banking Universe</h1>
+  <p>Official white-blue digital banking portal with retail, corporate, lending, cards, insurance, investment, and support operations.</p>
+  <div class="actions">
+    {% if user %}
+    <a class="btn" href="{{ url_for('dashboard') }}">Open Dashboard</a>
+    {% else %}
+    <a class="btn" href="{{ url_for('login') }}">Login</a>
+    <a class="btn ghost" href="{{ url_for('register') }}">Register</a>
+    {% endif %}
+  </div>
+</section>
+
+<section class="marquee-panel">
+  <h2>Live Scheme Banner</h2>
+  <div class="marquee-track">
+    <div class="marquee-content">
+      {% for item in schemes %}
+      <span>{{ item }}</span>
+      {% endfor %}
+      {% for item in schemes %}
+      <span>{{ item }}</span>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="grid-4">
+  <article class="card"><h3>Savings Accounts</h3><p>Regular, salary, senior citizen, youth, and digital accounts with full online controls.</p></article>
+  <article class="card"><h3>Deposits</h3><p>Fixed deposits, recurring deposits, tax saver deposits, and high-yield promotional plans.</p></article>
+  <article class="card"><h3>Loans</h3><p>Personal, home, business, education, and vehicle loans with fast underwriting pipeline.</p></article>
+  <article class="card"><h3>Cards</h3><p>Debit and credit card request, tracking, and block controls from self-service dashboard.</p></article>
+  <article class="card"><h3>Insurance</h3><p>Life, health, motor, and travel insurance with policy onboarding and premium records.</p></article>
+  <article class="card"><h3>Mutual Funds</h3><p>SIP setup, fund subscription, and investment record management modules.</p></article>
+  <article class="card"><h3>Share Market Desk</h3><p>Equity investment entry, symbol tracking, and digital portfolio views.</p></article>
+  <article class="card"><h3>Support</h3><p>Ticketing desk for service requests, disputes, account support, and operational queries.</p></article>
+</section>
+
+<section class="table-panel">
+  <h2>Critical Banking Notices</h2>
+  <table>
+    <thead><tr><th>#</th><th>Notice</th></tr></thead>
+    <tbody>
+      {% for n in notices %}
+      <tr><td>{{ loop.index }}</td><td>{{ n }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

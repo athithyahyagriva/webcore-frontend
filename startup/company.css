@@ -1,0 +1,61 @@
+/* Company: editorial corporate profile style */
+.page-company .page-hero .wrap {
+  background: #116d80;
+}
+
+.jobs-board {
+  border: 1px solid #b8e6ec;
+  border-radius: 16px;
+  background: #fff;
+  padding: 18px;
+  color: #123f4a;
+}
+
+.jobs-board .section-head h2 {
+  color: #0f5562;
+}
+
+.jobs-board .section-head p {
+  color: #2f6673;
+}
+
+.jobs-search {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.jobs-search input,
+.jobs-search select {
+  color: #123f4a;
+  background: #ffffff;
+  border-color: #abd9e3;
+}
+
+.jobs-search select option {
+  color: #123f4a;
+  background: #ffffff;
+}
+
+.job-item {
+  border: 1px solid #c8ebef;
+  border-radius: 12px;
+  background: #f6fdff;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+.job-item h4 {
+  margin: 0;
+  color: #0f5767;
+}
+
+.job-item p {
+  margin: 4px 0 0;
+  color: #3a6f7c;
+}
+
+@media (max-width: 860px) {
+  .jobs-search { grid-template-columns: 1fr; }
+}

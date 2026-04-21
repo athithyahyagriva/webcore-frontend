@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% set title = 'Insurance' %}
+{% block content %}
+<section class="form-panel">
+  <h2>Insurance Enrollment</h2>
+  <form method="post" class="form-grid two-col">
+    <label>Insurance Type
+      <select name="insurance_type"><option>Life Insurance</option><option>Health Insurance</option><option>Motor Insurance</option><option>Travel Insurance</option><option>Family Floater</option></select>
+    </label>
+    <label>Sum Assured<input type="number" step="0.01" name="sum_assured" min="10000" required /></label>
+    <label>Premium<input type="number" step="0.01" name="premium" min="100" required /></label>
+    <button class="btn" type="submit">Apply Policy</button>
+  </form>
+</section>
+
+<section class="table-panel">
+  <h2>Insurance Policies</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Type</th><th>Sum Assured</th><th>Premium</th><th>Status</th><th>Created</th></tr></thead>
+    <tbody>
+      {% for p in policies %}
+      <tr><td>{{ p['id'] }}</td><td>{{ p['insurance_type'] }}</td><td>INR {{ '%.2f'|format(p['sum_assured']) }}</td><td>INR {{ '%.2f'|format(p['premium']) }}</td><td>{{ p['status'] }}</td><td>{{ p['created_at'] }}</td></tr>
+      {% else %}
+      <tr><td colspan="6">No insurance records.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

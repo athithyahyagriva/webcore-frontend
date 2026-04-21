@@ -1,0 +1,14 @@
+[
+  {"id":101,"name":"Athithya X1 Ultra Phone","category":"Phones","brand":"Athithya","price":59999,"rating":4.8,"stock":34,"sellerId":"SLR-001","badge":"Flagship","image":"../images/shopping.jpg"},
+  {"id":102,"name":"OrbitBook Pro 14","category":"Laptops","brand":"Orbit","price":84990,"rating":4.7,"stock":16,"sellerId":"SLR-002","badge":"Top Rated","image":"../images/shopping.jpg"},
+  {"id":103,"name":"SoundPulse Max Buds","category":"Audio","brand":"SoundPulse","price":6999,"rating":4.4,"stock":88,"sellerId":"SLR-003","badge":"Deal","image":"../images/shopping.jpg"},
+  {"id":104,"name":"GameForce RX Controller","category":"Gaming","brand":"GameForce","price":4499,"rating":4.5,"stock":120,"sellerId":"SLR-001","badge":"Hot","image":"../images/shopping.jpg"},
+  {"id":105,"name":"AeroFit Smart Watch","category":"Wearables","brand":"AeroFit","price":11999,"rating":4.3,"stock":62,"sellerId":"SLR-004","badge":"New","image":"../images/shopping.jpg"},
+  {"id":106,"name":"NeoDesk 27 Monitor","category":"Electronics","brand":"NeoDesk","price":23990,"rating":4.6,"stock":22,"sellerId":"SLR-005","badge":"Editor Choice","image":"../images/shopping.jpg"},
+  {"id":107,"name":"PowerVault 20000","category":"Accessories","brand":"PowerVault","price":2499,"rating":4.2,"stock":170,"sellerId":"SLR-006","badge":"Best Value","image":"../images/shopping.jpg"},
+  {"id":108,"name":"UrbanFlex Backpack","category":"Fashion","brand":"UrbanFlex","price":2999,"rating":4.1,"stock":75,"sellerId":"SLR-007","badge":"Trending","image":"../images/shopping.jpg"},
+  {"id":109,"name":"ProChef Air Fryer","category":"Home","brand":"ProChef","price":8999,"rating":4.5,"stock":48,"sellerId":"SLR-008","badge":"Kitchen Star","image":"../images/shopping.jpg"},
+  {"id":110,"name":"Athithya Lite Phone","category":"Phones","brand":"Athithya","price":18999,"rating":4.0,"stock":140,"sellerId":"SLR-001","badge":"Budget","image":"../images/shopping.jpg"},
+  {"id":111,"name":"MotionPad Creator Tablet","category":"Electronics","brand":"MotionPad","price":32999,"rating":4.4,"stock":20,"sellerId":"SLR-003","badge":"Creator Pick","image":"../images/shopping.jpg"},
+  {"id":112,"name":"Skyline Mechanical Keyboard","category":"Accessories","brand":"Skyline","price":5499,"rating":4.6,"stock":58,"sellerId":"SLR-005","badge":"Pro Gear","image":"../images/shopping.jpg"}
+]

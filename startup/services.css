@@ -1,0 +1,74 @@
+/* Services page look: structured ops dashboard */
+.page-services .page-hero .wrap {
+  background: #11707b;
+}
+
+.service-ops {
+  border: 1px solid #b4e4e8;
+  border-radius: 16px;
+  background: #effafc;
+  padding: 18px;
+  color: #113f4a;
+}
+
+.advisor-box {
+  border: 1px solid #a9dde4;
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 20px;
+  color: #123f4a;
+}
+
+.advisor-box .section-head h2 {
+  color: #0f5562;
+}
+
+.advisor-box .section-head p {
+  color: #2f6673;
+}
+
+.advisor-box label {
+  color: #154d59;
+  font-weight: 700;
+}
+
+.advisor-box select,
+.advisor-box input {
+  color: #123f4a;
+  background: #ffffff;
+  border-color: #abd9e3;
+}
+
+.advisor-box select option {
+  color: #123f4a;
+  background: #ffffff;
+}
+
+.advisor-result {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid #b2e1e7;
+  border-radius: 12px;
+  background: #ecfbfd;
+  color: #124f58;
+  font-weight: 700;
+}
+
+.faq details {
+  border: 1px solid #c0e8ec;
+  border-radius: 12px;
+  background: #fff;
+  padding: 12px;
+  margin-bottom: 8px;
+  color: #1f5b67;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #125966;
+}
+
+.faq details p {
+  color: #2d6673;
+}

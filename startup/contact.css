@@ -1,0 +1,57 @@
+/* Contact: client onboarding desk style */
+.page-contact .page-hero .wrap {
+  background: #127184;
+}
+
+.branch-panel {
+  border: 1px solid #b6e4ea;
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 18px;
+  color: #123f4a;
+}
+
+.branch-panel h3 {
+  color: #0f5562;
+}
+
+.branch-panel label {
+  color: #154d59;
+  font-weight: 700;
+}
+
+.branch-panel select {
+  color: #123f4a;
+  background: #ffffff;
+  border-color: #abd9e3;
+}
+
+.branch-panel select option {
+  color: #123f4a;
+  background: #ffffff;
+}
+
+.branch-info {
+  margin-top: 10px;
+  border: 1px solid #c7ecf1;
+  border-radius: 12px;
+  background: #f4fdff;
+  padding: 12px;
+  color: #2d6471;
+}
+
+.slot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.slot {
+  border: 1px solid #b9e6ec;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  color: #1c5f6d;
+  background: #effdff;
+}
